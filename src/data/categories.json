@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Skincare",
+    "slug": "skincare",
+    "description": "Korean D-Tan face creams, sun damage repair, and Kojic Acid & Niacinamide brightening soaps.",
+    "image": "https://m.media-amazon.com/images/I/713S7fhXtDL._SL1000_.jpg",
+    "itemCount": 12,
+    "accent": "#E8A5B5"
+  },
+  {
+    "id": 2,
+    "name": "Fragrance & Attar",
+    "slug": "fragrance-attar",
+    "description": "Traditional alcohol-free herbal Kasturi paste attars, Kasturi Gold, and long-lasting musk perfumes.",
+    "image": "https://m.media-amazon.com/images/I/717dv0z51JL._SL1000_.jpg",
+    "itemCount": 8,
+    "accent": "#B76E79"
+  },
+  {
+    "id": 3,
+    "name": "Pain Relief & Wellness",
+    "slug": "pain-relief-wellness",
+    "description": "Japanese formula soothing massage gels with Arnica, Mugwort, and Camphor for joint & muscle relief.",
+    "image": "https://m.media-amazon.com/images/I/71hwj01UiPL._SL1000_.jpg",
+    "itemCount": 10,
+    "accent": "#4A7C59"
+  },
+  {
+    "id": 4,
+    "name": "Foot Care",
+    "slug": "foot-care",
+    "description": "Milky, Lavender, and Goat Milk exfoliating foot peel masks for baby-soft feet and cracked heel repair.",
+    "image": "https://m.media-amazon.com/images/I/51eR8whizvL._SL1000_.jpg",
+    "itemCount": 8,
+    "accent": "#B76E79"
+  },
+  {
+    "id": 5,
+    "name": "Makeup",
+    "slug": "makeup",
+    "description": "2-in-1 Korean anti-wrinkle foundation sticks with built-in blending contour brushes.",
+    "image": "https://m.media-amazon.com/images/I/61eHJ+EJKRL._SL1000_.jpg",
+    "itemCount": 6,
+    "accent": "#D4889B"
+  },
+  {
+    "id": 6,
+    "name": "Nail Care & Beauty Tools",
+    "slug": "nail-care-beauty-tools",
+    "description": "Anti-Paronychia nail relief oils, cuticle treatments, and rechargeable 2-in-1 facial & eyebrow trimmers.",
+    "image": "https://m.media-amazon.com/images/I/610c+Bq6rUL._SL1000_.jpg",
+    "itemCount": 5,
+    "accent": "#C59B27"
+  }
+]

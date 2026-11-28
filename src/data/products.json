@@ -1,0 +1,698 @@
+[
+  {
+    "id": 1,
+    "name": "Original Kasturi Paste Perfume, Traditional Musk Fragrance Attar (Pack of 3)",
+    "slug": "original-kasturi-paste-perfume-pack-of-3",
+    "brand": "Lucas SKIN CARE",
+    "category": "Fragrance & Attar",
+    "price": 249,
+    "originalPrice": 599,
+    "discount": 58,
+    "images": [
+      "https://m.media-amazon.com/images/I/717dv0z51JL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/61YIzNaK-9L._SL1000_.jpg"
+    ],
+    "shortDescription": "Traditional alcohol-free herbal Kasturi solid perfume paste with long-lasting sacred musk aroma.",
+    "description": "Crafted according to age-old Indian and Middle Eastern perfumery traditions, this Original Kasturi Paste Perfume delivers a rich, enchanting musk fragrance. Alcohol-free and 100% skin-safe, it is perfect for daily wear, religious ceremonies (Pooja, Namaz), festive celebrations, and auspicious gifting.",
+    "features": [
+      "Traditional alcohol-free solid Kasturi paste formulation",
+      "Long-lasting natural musk fragrance blends seamlessly with skin warmth",
+      "Pack of 3 convenient travel-friendly containers",
+      "Ideal for daily wear, Namaz, Pooja, and auspicious gifting",
+      "Safe for all skin types with zero burning sensation"
+    ],
+    "specifications": {
+      "Type": "Solid Attar / Perfume Paste",
+      "Quantity": "Pack of 3",
+      "Scent": "Natural Traditional Musk",
+      "Alcohol Free": "100% Alcohol-Free",
+      "Country of Origin": "India",
+      "Ideal For": "Men & Women (Unisex)"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Traditional-Fragrance/dp/B0H83X6ZR7",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 22,
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": 2,
+    "name": "KASTURI GOLD No.1 Original Kasturi Paste Attar (20g)",
+    "slug": "kasturi-gold-no-1-paste-attar-20g",
+    "brand": "Lucas SKIN CARE",
+    "category": "Fragrance & Attar",
+    "price": 94,
+    "originalPrice": 499,
+    "discount": 81,
+    "images": [
+      "https://m.media-amazon.com/images/I/51CSdapEzHL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/513eAckXkoL._SL1000_.jpg"
+    ],
+    "shortDescription": "Concentrated herbal solid ittar with enduring royal musk notes for daily spiritual & casual wear.",
+    "description": "Kasturi Gold No. 1 is an exquisite herbal paste ittar made from natural aromatic essences. A tiny dab on pulse points releases a comforting, spiritual musk note that lasts throughout the day without fading.",
+    "features": [
+      "Pure Kasturi herbal paste formula",
+      "Alcohol-free and non-staining on apparel",
+      "Pocket-sized 20g container for quick touch-ups on the go",
+      "Beloved for Pooja, prayer rituals, and evening gatherings",
+      "Remarkable value with high projection"
+    ],
+    "specifications": {
+      "Type": "Herbal Solid Ittar",
+      "Quantity": "20g",
+      "Scent": "Royal Kasturi Gold Musk",
+      "Alcohol Free": "Yes",
+      "Country of Origin": "India",
+      "Ideal For": "Unisex"
+    },
+    "amazonUrl": "https://www.amazon.in/KASTURI-Original-Kasturi-Fragrance-Alcohol-Free/dp/B0HJWNPNZQ",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": 4.9,
+    "reviewsCount": 18,
+    "isBestSeller": true,
+    "isNew": true
+  },
+  {
+    "id": 3,
+    "name": "Lucas SKIN CARE Korean Tan Removal Face Cream (200g)",
+    "slug": "lucas-korean-tan-removal-face-cream-200g",
+    "brand": "Lucas SKIN CARE",
+    "category": "Skincare",
+    "price": 249,
+    "originalPrice": 699,
+    "discount": 64,
+    "images": [
+      "https://m.media-amazon.com/images/I/713S7fhXtDL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/71fuhOLqSGL._SL1000_.jpg"
+    ],
+    "shortDescription": "Dermatologically tested Korean formula clearing stubborn sun tan, dark spots, and dullness.",
+    "description": "Formulated with Korean skincare science, this Tan Removal Cream penetrates deeply to reverse sun-induced tanning and environmental pollution damage. Enriched with botanical brightening extracts and hydrating complexes, it evens out skin tone while leaving your face silky and radiant.",
+    "features": [
+      "Advanced Korean De-Tan technology for face and neck",
+      "Visibly fades stubborn sun tanning and dark patches",
+      "Deeply hydrates without feeling heavy or oily",
+      "Dermatologically tested and suitable for both men and women",
+      "Generous 200g salon-size tub"
+    ],
+    "specifications": {
+      "Type": "De-Tan Face Cream",
+      "Quantity": "200g",
+      "Skin Type": "All Skin Types, Sun-Damaged Skin",
+      "Formula": "Korean Skin Brightening Complex",
+      "Country of Origin": "India",
+      "Ideal For": "Men & Women"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-Korean-Removal-Cream-Women/dp/B0H6MZC56M",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 35,
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": 4,
+    "name": "Instant D-Tan Cream - Fast Skin Brightening & Sun Tan Removal (100g)",
+    "slug": "instant-d-tan-cream-skin-brightening-100g",
+    "brand": "Lucas SKIN CARE",
+    "category": "Skincare",
+    "price": 249,
+    "originalPrice": 699,
+    "discount": 64,
+    "images": [
+      "https://m.media-amazon.com/images/I/61Oa-JPPKJL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/61PicSS8rwL._SL1000_.jpg"
+    ],
+    "shortDescription": "Fast-acting de-tan formula clearing hyperpigmentation and restoring natural glow.",
+    "description": "Revive dull and sun-exposed skin in just 15 minutes. This gentle yet powerful D-Tan face pack cream exfoliates surface dead skin cells, lifts deep tanning, and restores your natural healthy radiance.",
+    "features": [
+      "Quick 15-minute tan removal application",
+      "Helps diminish sun spots and uneven patches",
+      "Nourishing herbal formula prevents post-tan dryness",
+      "Leaves skin visibly clearer and glowing",
+      "Safe for sensitive facial skin"
+    ],
+    "specifications": {
+      "Type": "Face D-Tan Pack / Cream",
+      "Quantity": "100g",
+      "Skin Type": "Normal, Oily, Combination",
+      "Key Benefits": "De-Tan, Brightening, Dark Spot Reduction",
+      "Country of Origin": "India",
+      "Ideal For": "Unisex"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Instant-D-Tan/dp/B0H6P59115",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": 4.7,
+    "reviewsCount": 28,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 5,
+    "name": "Korean Whitening Soap with Kojic Acid, Vitamin C & Niacinamide (Pack of 2)",
+    "slug": "korean-whitening-soap-kojic-acid-niacinamide-pack-of-2",
+    "brand": "Lucas SKIN CARE",
+    "category": "Skincare",
+    "price": 244,
+    "originalPrice": 699,
+    "discount": 65,
+    "images": [
+      "https://m.media-amazon.com/images/I/61ToxxDJBDL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/41CMeqKyG-L._SL1000_.jpg"
+    ],
+    "shortDescription": "Powerhouse brightening soap bar blending Kojic Acid, Niacinamide, and Vitamin C for face & body.",
+    "description": "Say goodbye to dull, tanned skin with this Korean Whitening Bath Soap. Formulated with dermatologist-praised ingredients including Kojic Acid, Niacinamide, and antioxidant Vitamin C, it gently washes away impurities while evening out pigmentation on face, neck, elbows, and knees.",
+    "features": [
+      "Triple action: Kojic Acid + Vitamin C + Niacinamide",
+      "Fades dark spots, sun tanning, and rough patches",
+      "Suitable for both daily facial cleanse and full body bath",
+      "Creamy, luxurious lather that doesn't strip skin moisture",
+      "Pack of 2 value bars (100g each)"
+    ],
+    "specifications": {
+      "Type": "Brightening Bath & Face Soap",
+      "Quantity": "2 Bars (100g each)",
+      "Key Ingredients": "Kojic Acid, Niacinamide, Vitamin C",
+      "Target Areas": "Face, Neck, Arms, Body",
+      "Country of Origin": "India",
+      "Ideal For": "Men & Women"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Korean-Whitening/dp/B0GMWLVKDF",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 42,
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": 6,
+    "name": "Japanese Formula Soothing Massage Gel for Joint & Muscle Pain Relief (Pack of 2)",
+    "slug": "japanese-formula-soothing-pain-relief-massage-gel-pack-of-2",
+    "brand": "Lucas SKIN CARE",
+    "category": "Pain Relief & Wellness",
+    "price": 249,
+    "originalPrice": 1599,
+    "discount": 84,
+    "images": [
+      "https://m.media-amazon.com/images/I/71hwj01UiPL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/61PEwCH2xKL._SL1000_.jpg"
+    ],
+    "shortDescription": "Fast-absorbing herbal formula with Camphor & Nirgundi Oil for knees, back, neck & muscle comfort.",
+    "description": "Engineered with Japanese joint-care herbal technology, this soothing massage gel provides deep, penetrating relief from joint stiffness, knee ache, lower back stress, and tired muscle fatigue. Enriched with Camphor, Arnica, Mugwort, and Nirgundi oil, it absorbs quickly with zero greasy residue.",
+    "features": [
+      "Original Japanese formula with fast-acting herbal extracts",
+      "Targets knee pain, back discomfort, stiff neck, and sore shoulders",
+      "Enriched with Arnica, Mugwort, Camphor, and Nirgundi Oil",
+      "Non-greasy, fast-absorbing gel texture",
+      "FDCA approved formulation (Pack of 2 x 100g)"
+    ],
+    "specifications": {
+      "Type": "Pain Relief Massage Gel",
+      "Quantity": "Pack of 2 (100g each)",
+      "Key Ingredients": "Arnica, Mugwort, Camphor, Nirgundi Oil, Hyaluronic Acid",
+      "Target Areas": "Knees, Lower Back, Neck, Shoulders, Legs",
+      "Country of Origin": "India",
+      "Ideal For": "Adults, Seniors, Athletes"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Japanese-Soothing/dp/B0GQ515VX5",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": 4.9,
+    "reviewsCount": 64,
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": 7,
+    "name": "Milky Foot Peel Mask for Dead Skin & Cracked Heel Removal",
+    "slug": "milky-foot-peel-mask-dead-skin-removal",
+    "brand": "Lucas SKIN CARE",
+    "category": "Foot Care",
+    "price": 199,
+    "originalPrice": 1299,
+    "discount": 85,
+    "images": [
+      "https://m.media-amazon.com/images/I/51eR8whizvL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/511ugpJL5KL._SL1000_.jpg"
+    ],
+    "shortDescription": "Exfoliating botanical sock mask gently peeling away rough calluses and dry cracked skin.",
+    "description": "Treat your feet to an at-home luxury pedicure. These exfoliating sock masks contain natural fruit acids and milk extracts that loosen hardened dead skin and thick calluses over 5-7 days. Within two weeks, rough cracked heels peel away to unveil baby-soft, smooth feet.",
+    "features": [
+      "Effortless slip-on sock design fits all foot sizes",
+      "Formulated with natural lactic acids and milk essence",
+      "Peels off rough calluses, hard skin, and cracked heel edges naturally",
+      "Painless, safe, and deeply moisturising pedicure alternative",
+      "Noticeable transformation within 7 to 10 days"
+    ],
+    "specifications": {
+      "Type": "Foot Peeling Sock Mask",
+      "Quantity": "1 Pair (2 Booties)",
+      "Key Ingredients": "Milk Essence, Fruit Acids, Botanical Extracts",
+      "Application Time": "60 to 90 minutes",
+      "Country of Origin": "India",
+      "Ideal For": "Men & Women"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Hydrating-Essential/dp/B0GT9F84TJ",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 51,
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": 8,
+    "name": "Lavender Exfoliating Foot Mask for Dead Skin Removal",
+    "slug": "lavender-exfoliating-foot-mask",
+    "brand": "Lucas SKIN CARE",
+    "category": "Foot Care",
+    "price": 199,
+    "originalPrice": 299,
+    "discount": 33,
+    "images": [
+      "https://m.media-amazon.com/images/I/41pHIL6P6lL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/51wAiJ53E8L._SL1000_.jpg"
+    ],
+    "shortDescription": "Calming lavender-infused foot peel mask for cracked heel repair and soft, rejuvenated feet.",
+    "description": "Infused with therapeutic French lavender oil and gentle exfoliating AHA/BHA extracts, this foot mask soothes tired, achy feet while removing tough calluses. Unwind while the botanical serum hydrates and prepares dry skin for a natural peel.",
+    "features": [
+      "Enriched with soothing Lavender essential oil",
+      "Helps eliminate dead skin and rough heel cracks",
+      "Relaxes foot fatigue with aromatherapy benefits",
+      "Cruelty-free and dermatologist formulated",
+      "Clean, mess-free wearable socks"
+    ],
+    "specifications": {
+      "Type": "Exfoliating Foot Mask",
+      "Quantity": "1 Pair",
+      "Scent": "Natural French Lavender",
+      "Benefits": "Dead Skin Removal, Heel Softening, Odor Control",
+      "Country of Origin": "India",
+      "Ideal For": "Unisex"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-Lavender-Exfoliating-Moisturizing-Treatment/dp/B0GSMYBKHX",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": 4.7,
+    "reviewsCount": 29,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 9,
+    "name": "2-in-1 Korean Anti-Wrinkle Foundation Stick with Built-in Brush",
+    "slug": "2-in-1-korean-anti-wrinkle-foundation-stick-with-brush",
+    "brand": "Lucas SKIN CARE",
+    "category": "Makeup",
+    "price": 249,
+    "originalPrice": 899,
+    "discount": 72,
+    "images": [
+      "https://m.media-amazon.com/images/I/51y8Ns3cUoL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/61eHJ+EJKRL._SL1000_.jpg"
+    ],
+    "shortDescription": "Double-headed foundation stick with built-in contour blender brush for flawless traceless coverage.",
+    "description": "Achieve a salon-airbrushed complexion anywhere. This double-ended cosmetic stick combines a creamy, anti-wrinkle buildable foundation on one side and a premium soft micro-bristle blending brush on the other. Seamlessly blurs pores, fine lines, and blemishes without caking.",
+    "features": [
+      "Convenient 2-in-1 design: Foundation Stick + Soft Contour Brush",
+      "Anti-wrinkle hydrating formula prevents settling into fine lines",
+      "Medium to high buildable coverage with natural satin finish",
+      "Waterproof, sweat-proof, and long-lasting 16-hour wear",
+      "Compact and mess-free for purse or travel bag"
+    ],
+    "specifications": {
+      "Type": "Foundation Stick with Brush",
+      "Shade": "Natural Warm Beige",
+      "Finish": "Flawless Radiant Satin",
+      "Coverage": "Medium to Full Buildable",
+      "Country of Origin": "India",
+      "Ideal For": "All Skin Types"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Anti-Wrinkle-Long-Lasting/dp/B0GN2VV1Q2",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 38,
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": 10,
+    "name": "Flawless Eraser Foundation Stick with Contour Brush",
+    "slug": "flawless-eraser-foundation-stick-with-brush",
+    "brand": "Lucas SKIN CARE",
+    "category": "Makeup",
+    "price": 299,
+    "originalPrice": 799,
+    "discount": 63,
+    "images": [
+      "https://m.media-amazon.com/images/I/61eHJ+EJKRL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/41cfxh1WXQL._SL1000_.jpg"
+    ],
+    "shortDescription": "High-coverage creamy concealer and foundation stick with removable cleaning bristles.",
+    "description": "The ultimate multi-tasker. Conceal dark circles, contour cheekbones, and even out overall facial tone with our double-particle micro-formula. The dense, angled brush head blends pigment effortlessly with zero brush streaks.",
+    "features": [
+      "Double-particle formula for ultra-strong coverage",
+      "Built-in removable and washable contour bristles",
+      "Instantly camouflages redness, acne scars, and dark circles",
+      "Lightweight feel that moves naturally with your skin",
+      "All-day transfer-resistant hold"
+    ],
+    "specifications": {
+      "Type": "Concealer & Foundation Stick",
+      "Finish": "Natural Matte",
+      "Key Feature": "Built-In Detachable Brush",
+      "Country of Origin": "India",
+      "Ideal For": "Face & Neck Makeup"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Foundation-Long-Acting/dp/B0GQ4WBLV6",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": 4.7,
+    "reviewsCount": 24,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 11,
+    "name": "Anti Paronychia Relief Oil for Nail Treatment & Pain Relief (10ml)",
+    "slug": "anti-paronychia-nail-relief-oil-10ml",
+    "brand": "Lucas SKIN CARE",
+    "category": "Nail Care & Beauty Tools",
+    "price": 94,
+    "originalPrice": 699,
+    "discount": 86,
+    "images": [
+      "https://m.media-amazon.com/images/I/61ZkTVVJYJL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/61OHEqGFLdL._SL1000_.jpg"
+    ],
+    "shortDescription": "Herbal anti-bacterial liquid drops soothing ingrown toenails, paronychia pain, and cuticle redness.",
+    "description": "Formulated with targeted herbal extracts, this fast-acting liquid drops treatment penetrates deeply beneath the nail bed to soothe throbbing pain, reduce redness, and sanitize infected ingrown nails and paronychia conditions. Comes with a precision applicator.",
+    "features": [
+      "Rapidly relieves pain and inflammation from ingrown toenails",
+      "Herbal sanitizing formula combats fungal and bacterial buildup",
+      "Softens embedded nails for easier clipping and healing",
+      "Convenient precision dropper for targeted application",
+      "Gentle, non-staining, and suitable for fingernails and toenails"
+    ],
+    "specifications": {
+      "Type": "Nail Treatment & Sanitizing Oil",
+      "Quantity": "10ml Drops with Applicator",
+      "Target Issues": "Paronychia, Ingrown Nails, Cuticle Swelling",
+      "Country of Origin": "India",
+      "Ideal For": "Men & Women"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Paronychia-Sanitizing/dp/B0GMWVR3SH",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 31,
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": 12,
+    "name": "Nail & Cuticle Care Oil - Nourishing Fingernail & Toenail Treatment (30ml)",
+    "slug": "nail-and-cuticle-care-oil-30ml",
+    "brand": "Lucas SKIN CARE",
+    "category": "Nail Care & Beauty Tools",
+    "price": 217,
+    "originalPrice": 799,
+    "discount": 73,
+    "images": [
+      "https://m.media-amazon.com/images/I/61Btq3ifK+L._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/61OHEqGFLdL._SL1000_.jpg"
+    ],
+    "shortDescription": "Deep conditioning elixir strengthening brittle nails and rejuvenating peeling cuticles.",
+    "description": "Rescue cracked, brittle, and dry nails with our nutrient-dense Cuticle Care Oil. Rich in Vitamin E, Jojoba, and sweet almond oils, this easy-apply serum hydrates the nail matrix, promotes faster growth, and prevents painful hangnails.",
+    "features": [
+      "Fortifies thin, peeling, and fragile nails",
+      "Deeply conditions dry, ragged cuticles",
+      "Fast-absorbing formula with a pleasant subtle scent",
+      "Generous 30ml dropper bottle for months of daily care",
+      "Safe for natural nails, gel polish, and acrylic extensions"
+    ],
+    "specifications": {
+      "Type": "Nail & Cuticle Conditioning Oil",
+      "Quantity": "30ml",
+      "Key Ingredients": "Vitamin E, Jojoba Oil, Sweet Almond Oil",
+      "Country of Origin": "India",
+      "Ideal For": "Hand & Foot Nail Care"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-Nourishing-Fingernail-Healthy-Looking-Well-Maintained/dp/B0HPG72R2X",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": 4.7,
+    "reviewsCount": 19,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 13,
+    "name": "2-in-1 Eyebrow Trimmer & Facial Hair Removal Epilator for Women (USB Rechargeable)",
+    "slug": "2-in-1-eyebrow-trimmer-facial-hair-remover-women",
+    "brand": "Lucas SKIN CARE",
+    "category": "Nail Care & Beauty Tools",
+    "price": 269,
+    "originalPrice": 799,
+    "discount": 66,
+    "images": [
+      "https://m.media-amazon.com/images/I/610c+Bq6rUL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/61EtZwmhA1L._SL1000_.jpg"
+    ],
+    "shortDescription": "Painless electric precision trimmer for eyebrows, upper lip, chin, and peach fuzz with built-in LED light.",
+    "description": "Ditch painful waxing and threading. This dual-head USB rechargeable beauty trimmer features hypoallergenic stainless steel blades that gently remove peach fuzz, upper lip hair, and shape brows without redness or ingrown hairs. Built-in soft LED illumination ensures you never miss a stray hair.",
+    "features": [
+      "2-in-1 interchangeable heads: Precision Brow Tip + Round Facial Epilator",
+      "100% painless and safe for sensitive skin",
+      "Built-in smart LED light for high visibility",
+      "USB rechargeable — no battery replacement needed",
+      "Sleek lipstick-sized ergonomic design for on-the-go touchups"
+    ],
+    "specifications": {
+      "Type": "Rechargeable Electric Facial Trimmer",
+      "Power": "USB Rechargeable",
+      "Heads Included": "2 Interchangeable Heads",
+      "Features": "Built-in LED Light, Hypoallergenic Blades",
+      "Country of Origin": "India",
+      "Ideal For": "Women Face & Eyebrow Grooming"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Eyebrow-Trimmer/dp/B0H8YDS8HT",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 45,
+    "isBestSeller": true,
+    "isNew": false
+  },
+  {
+    "id": 14,
+    "name": "KASTURI Supari Fragrance Air Freshener (Pack of 3)",
+    "slug": "kasturi-supari-fragrance-air-freshener-pack-of-3",
+    "brand": "Lucas SKIN CARE",
+    "category": "Fragrance & Attar",
+    "price": 269,
+    "originalPrice": 899,
+    "discount": 70,
+    "images": [
+      "https://m.media-amazon.com/images/I/51d9BW2+naL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/51sUErI6ugL._SL1000_.jpg"
+    ],
+    "shortDescription": "Long-lasting compact aromatic odour eliminator for car, home, wardrobe, and bathroom.",
+    "description": "Fill your living spaces and vehicles with the invigorating aroma of traditional Kasturi Supari. These compact aroma containers neutralize stale odours and continuously disperse an uplifting, refreshing fragrance for weeks.",
+    "features": [
+      "Authentic sweet Kasturi Supari traditional fragrance",
+      "Effective odour neutralizer for cars, bathrooms, and closets",
+      "Spill-proof, long-lasting solid gel technology",
+      "Pack of 3 multipurpose containers",
+      "Natural uplifting fragrance for stress relief"
+    ],
+    "specifications": {
+      "Type": "Room & Car Air Freshener",
+      "Quantity": "Pack of 3 Containers",
+      "Scent": "Traditional Kasturi Supari",
+      "Duration": "Up to 30 Days Per Tub",
+      "Country of Origin": "India",
+      "Ideal For": "Car, Home, Office, Wardrobe"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-Fragrance-Freshener-Eliminator-Container/dp/B0HN7KSRTD",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": 4.7,
+    "reviewsCount": 16,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 15,
+    "name": "Kasturi Attar Paste COMBO PACK (Pack of 4)",
+    "slug": "kasturi-attar-paste-combo-pack-of-4",
+    "brand": "Lucas SKIN CARE",
+    "category": "Fragrance & Attar",
+    "price": 299,
+    "originalPrice": 899,
+    "discount": 67,
+    "images": [
+      "https://m.media-amazon.com/images/I/61eTa7bRtfL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/617xYJKrDWL._SL1000_.jpg"
+    ],
+    "shortDescription": "Unique herbal musk scent combo pack, alcohol-free and alluring for men and women.",
+    "description": "Our best-value bundle of genuine Kasturi ittar paste. Formulated without synthetic spirit or alcohol, each tub provides a dense, warm musk aroma that clings softly to clothing and skin for up to 12 hours.",
+    "features": [
+      "Complete 4-piece bulk combo pack",
+      "Alcohol-free and purely herbal aromatic base",
+      "Ideal for religious rituals, Friday prayers, and family gifting",
+      "Warm, captivating sillage with universal appeal",
+      "Travel-friendly leak-proof containers"
+    ],
+    "specifications": {
+      "Type": "Herbal Solid Ittar Combo",
+      "Quantity": "Pack of 4",
+      "Scent": "Natural Kasturi Musk",
+      "Alcohol Free": "Yes",
+      "Country of Origin": "India",
+      "Ideal For": "Unisex"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Alcohol-Free-Long-Lasting/dp/B0H7S2J34V",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 26,
+    "isBestSeller": false,
+    "isNew": false
+  },
+  {
+    "id": 16,
+    "name": "Japanese Formula Soothing Massage Gel (300g Value Pack of 3)",
+    "slug": "japanese-soothing-massage-gel-pack-of-3",
+    "brand": "Lucas SKIN CARE",
+    "category": "Pain Relief & Wellness",
+    "price": 299,
+    "originalPrice": 1299,
+    "discount": 77,
+    "images": [
+      "https://m.media-amazon.com/images/I/510FvyCPcsL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/51-kf6mtXCL._SL1000_.jpg"
+    ],
+    "shortDescription": "Maximum value 3-pack pain relief massage balm with Arnica, Mugwort & Hyaluronic Acid.",
+    "description": "Stock up on everyday joint and muscle comfort. This 3-pack of Japanese soothing massage gel provides ongoing therapeutic comfort for chronic knee stiffness, desk-work neck tension, and post-workout soreness.",
+    "features": [
+      "3 full tubs (100g each) for extended household relief",
+      "Fast-acting cooling and relaxing herbal sensation",
+      "Deeply penetrating formula reaches tense joints and muscle fibers",
+      "Zero medicinal lingering smell — fresh botanical aroma",
+      "Suitable for seniors and daily desk workers"
+    ],
+    "specifications": {
+      "Type": "Soothing Joint & Muscle Gel",
+      "Quantity": "Pack of 3 (100g each)",
+      "Key Ingredients": "Arnica, Mugwort, Eucalyptus, Hyaluronic Acid",
+      "Country of Origin": "India",
+      "Ideal For": "Daily Pain Management"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Japanese-Soothing/dp/B0GMXT2C3H",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": 4.9,
+    "reviewsCount": 49,
+    "isBestSeller": false,
+    "isNew": false
+  },
+  {
+    "id": 17,
+    "name": "Exfoliating Foot Peel Mask with Goat Milk Essence",
+    "slug": "goat-milk-essence-exfoliating-foot-peel-mask",
+    "brand": "Lucas SKIN CARE",
+    "category": "Foot Care",
+    "price": 199,
+    "originalPrice": 899,
+    "discount": 78,
+    "images": [
+      "https://m.media-amazon.com/images/I/615i9xHpMYL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/517cjYev9IL._SL1000_.jpg"
+    ],
+    "shortDescription": "Deep exfoliating foot socks with pure Goat Milk to nourish dry skin while gently sloughing calluses.",
+    "description": "Enriched with nutrient-rich Goat Milk proteins, Glycolic Acid, and botanical oils, this foot treatment deeply moisturizes parched feet while activating a natural exfoliation cycle that reveals silky, healthy new skin.",
+    "features": [
+      "Infused with real Goat Milk essence for barrier nourishment",
+      "Deep exfoliation with gentle Glycolic and fruit enzymes",
+      "Softens hard crusts and stubborn heel cracks",
+      "Unisex fit suitable for all foot dimensions",
+      "Safe, hygienic, and mess-free at-home treatment"
+    ],
+    "specifications": {
+      "Type": "Nourishing Foot Peel Mask",
+      "Quantity": "1 Pair (Pack of 1)",
+      "Key Ingredients": "Goat Milk Essence, Glycolic Acid, Hyaluronic Acid",
+      "Country of Origin": "India",
+      "Ideal For": "Dry & Callused Feet"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Exfoliating-Essence/dp/B0GT9Z7WMB",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 33,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 18,
+    "name": "3-Pack Korean Whitening Soap with Kojic Acid & Vitamin C",
+    "slug": "3-pack-korean-whitening-soap-kojic-acid",
+    "brand": "Lucas SKIN CARE",
+    "category": "Skincare",
+    "price": 239,
+    "originalPrice": 899,
+    "discount": 73,
+    "images": [
+      "https://m.media-amazon.com/images/I/61iZ8HptQQL._SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/41Sce+YN5CL._SL1000_.jpg"
+    ],
+    "shortDescription": "Complete 3-pack brightening cleansing bars for face and body pigmentation removal.",
+    "description": "Stock up with our family value 3-pack of Korean Whitening Soap. Regular use helps clear accumulated sun tan, smooth bumpy skin texture, and restore even luminosity across your body.",
+    "features": [
+      "3 full bars (100g each) for extended daily cleansing",
+      "Formulated with Kojic Acid, Niacinamide, and Vitamin C",
+      "Gentle daily exfoliation reduces dark patches",
+      "Suitable for all skin types and family members",
+      "Leaves skin noticeably refreshed and supple"
+    ],
+    "specifications": {
+      "Type": "Whitening & De-Tan Soap",
+      "Quantity": "Pack of 3 (100g each)",
+      "Key Ingredients": "Kojic Acid, Vitamin C, Niacinamide",
+      "Country of Origin": "India",
+      "Ideal For": "Face & Body"
+    },
+    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Korean-Whitening/dp/B0GMWSY6LV",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewsCount": 57,
+    "isBestSeller": true,
+    "isNew": false
+  }
+]
