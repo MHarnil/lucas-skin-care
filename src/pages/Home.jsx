@@ -64,7 +64,7 @@ const HERO_TRIO = [
     discount: '30% OFF',
     rating: 4.7,
     reviews: '340+',
-    image: 'https://m.media-amazon.com/images/I/71e06VdE9UL._SL1000_.jpg',
+    image: 'https://m.media-amazon.com/images/I/71hwj01UiPL._SL1000_.jpg',
     url: '/product/lucas-japanese-joint-pain-relief-massage-gel-100g',
     amazonUrl: 'https://www.amazon.in/dp/B0D49SK876',
   },
