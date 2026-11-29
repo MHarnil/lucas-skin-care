@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -8,6 +8,8 @@ import {
   Award,
   Truck,
   RotateCcw,
+  Star,
+  CheckCircle2,
 } from 'lucide-react';
 import productsData from '../data/products.json';
 import categoriesData from '../data/categories.json';
@@ -15,6 +17,84 @@ import CategoryCard from '../components/CategoryCard';
 import ProductGrid from '../components/ProductGrid';
 import ProductCard from '../components/ProductCard';
 import { useSEO } from '../hooks/useSEO';
+
+const AMAZON_STORE_URL =
+  'https://www.amazon.in/s?me=A3KB9SSR8RLK50&marketplaceID=A21TJRUUN4KGV';
+
+const HERO_SLIDES = [
+  {
+    id: 'korean-detan',
+    title: 'Korean Tan Removal Face & Body Cream (200g)',
+    tagline: 'Instant Sun Tan Removal & Radiant Skin Glow',
+    price: 269,
+    originalPrice: 499,
+    discount: '46% OFF',
+    rating: 4.8,
+    reviews: '520+ Reviews',
+    badge: 'Skincare Bestseller #1',
+    category: 'Skincare',
+    shortName: 'De-Tan Cream',
+    image: 'https://m.media-amazon.com/images/I/713S7fhXtDL._SL1000_.jpg',
+    url: '/product/lucas-korean-tan-removal-face-cream-200g',
+    amazonUrl: 'https://www.amazon.in/dp/B0D7HK837T',
+  },
+  {
+    id: 'kasturi-attar',
+    title: 'Pure Kasturi Solid Paste Attar Perfume (15g)',
+    tagline: '100% Alcohol-Free Long Lasting Spiritual Aroma',
+    price: 299,
+    originalPrice: 499,
+    discount: '40% OFF',
+    rating: 4.9,
+    reviews: '410+ Reviews',
+    badge: 'Luxury Fragrance Choice',
+    category: 'Fragrance & Attar',
+    shortName: 'Kasturi Attar',
+    image: 'https://m.media-amazon.com/images/I/717dv0z51JL._SL1000_.jpg',
+    url: '/product/lucas-kasturi-solid-paste-attar-15g',
+    amazonUrl: 'https://www.amazon.in/dp/B0DYM82FMB',
+  },
+  {
+    id: 'pain-relief',
+    title: 'Japanese Muscle & Joint Pain Relief Massage Gel (100g)',
+    tagline: 'Deep Fast Acting Herbal Recovery with Camphor & Menthol',
+    price: 279,
+    originalPrice: 399,
+    discount: '30% OFF',
+    rating: 4.7,
+    reviews: '340+ Reviews',
+    badge: 'Pain Relief & Wellness',
+    category: 'Pain Relief & Wellness',
+    shortName: 'Pain Relief Gel',
+    image: 'https://m.media-amazon.com/images/I/71e06VdE9UL._SL1000_.jpg',
+    url: '/product/lucas-japanese-joint-pain-relief-massage-gel-100g',
+    amazonUrl: 'https://www.amazon.in/dp/B0D49SK876',
+  },
+  {
+    id: 'foot-peel',
+    title: 'Exfoliating Foot Peel Mask Lavender (1 Pair)',
+    tagline: 'Peels Dead Cracked Skin in 7-10 Days for Baby-Soft Feet',
+    price: 199,
+    originalPrice: 399,
+    discount: '50% OFF',
+    rating: 4.8,
+    reviews: '280+ Reviews',
+    badge: 'Spa Foot Care Treatment',
+    category: 'Foot Care',
+    shortName: 'Foot Peel Mask',
+    image: 'https://m.media-amazon.com/images/I/71vJ3-T10GL._SL1000_.jpg',
+    url: '/product/lucas-exfoliating-foot-peel-mask-lavender',
+    amazonUrl: 'https://www.amazon.in/dp/B0DC8LTYH4',
+  },
+];
+
+const QUICK_CATEGORIES = [
+  { label: '✨ Korean De-Tan', to: '/category/skincare' },
+  { label: '🌸 Kasturi Attars', to: '/category/fragrance-attar' },
+  { label: '🌿 Pain Relief', to: '/category/pain-relief-wellness' },
+  { label: '🦶 Foot Peel', to: '/category/foot-care' },
+  { label: '💄 Makeup', to: '/category/makeup' },
+];
 
 const WHY_SHOP_ITEMS = [
   {
@@ -50,6 +130,16 @@ export default function Home() {
       'Explore official Lucas Skin Care products — Korean De-Tan skincare, Kasturi paste attars, Japanese joint pain relief gels, and foot peel masks with direct links to Amazon.',
   });
 
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  // Auto-rotate hero spotlight every 5 seconds
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % HERO_SLIDES.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, []);
+
   // Compute live product count per category
   const categoryCounts = productsData.reduce((acc, product) => {
     acc[product.category] = (acc[product.category] || 0) + 1;
@@ -64,96 +154,231 @@ export default function Home() {
     .filter((p) => p.featured)
     .slice(0, 4);
 
+  const currentHero = HERO_SLIDES[activeSlide];
+
   return (
     <div className="space-y-16 sm:space-y-24">
-      {/* 1. HERO BANNER */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#FDF1F4] via-[#FFF9F7] to-[#F9E6EC] border-b border-[#F3E5E0]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-24">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            {/* Hero Text */}
-            <div className="lg:col-span-6 space-y-6 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/85 border border-[#E8A5B5]/60 text-xs font-semibold uppercase tracking-widest text-[#B76E79] shadow-2xs">
-                <Sparkles className="w-3.5 h-3.5" />
-                <span>Official Lucas Skin Care Store</span>
+      {/* 1. NEW INTERACTIVE HERO BANNER */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#FFF5F7] via-[#FFF9F7] to-[#FCEEF3] border-b border-[#F3E5E0]">
+        {/* Subtle decorative background circles */}
+        <div className="absolute top-0 right-0 w-96 h-96 bg-[#FDF1F4] rounded-full blur-3xl opacity-70 pointer-events-none -mr-20 -mt-20" />
+        <div className="absolute bottom-0 left-0 w-80 h-80 bg-[#FFF0F4] rounded-full blur-3xl opacity-60 pointer-events-none -ml-20 -mb-20" />
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 lg:py-20 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            {/* Left Column: Headline, Trust & CTAs */}
+            <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
+              {/* Trust Pill */}
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E8A5B5] shadow-xs text-xs font-semibold text-[#B76E79]">
+                <span className="w-4 h-4 rounded bg-[#FF9900] text-[#131921] flex items-center justify-center font-bold text-[10px] leading-none">
+                  a
+                </span>
+                <span>Official Amazon Verified Brand Storefront</span>
+                <span className="text-[#8F8489]">•</span>
+                <span className="text-amber-600 font-bold flex items-center gap-1">
+                  <Star className="w-3 h-3 fill-amber-500 text-amber-500" />
+                  4.8 / 5 Rating
+                </span>
               </div>
 
-              <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-[#292526] leading-[1.1] tracking-tight">
-                Discover Lucas{' '}
-                <span className="text-[#B76E79] italic font-semibold">Skin Care</span>
+              {/* Main Headline */}
+              <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-[#292526] leading-[1.12] tracking-tight">
+                Pure Luxury Skincare &{' '}
+                <span className="text-[#B76E79] italic font-semibold block mt-1">
+                  Authentic Fragrances
+                </span>
               </h1>
 
-              <p className="text-base sm:text-lg text-[#665E62] max-w-xl mx-auto lg:mx-0 leading-relaxed">
-                Explore our full line of Korean De-Tan skincare, traditional Kasturi solid attars,
-                Japanese joint pain relief massage gels, and exfoliating foot peel masks—all with
-                direct purchase links to our official Amazon store.
+              {/* High-Converting Subheadline */}
+              <p className="text-sm sm:text-base lg:text-lg text-[#665E62] max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                Discover authentic Korean sun tan removal formulations, 100% alcohol-free handcrafted
+                Kasturi solid attars, and herbal wellness remedies. Every product ships directly
+                from our verified Amazon India merchant store with{' '}
+                <strong className="text-[#292526] font-semibold">
+                  Cash on Delivery (COD) & Prime Delivery
+                </strong>.
               </p>
 
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+              {/* Call to Action Buttons */}
+              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-1">
                 <Link
                   to="/shop"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-[#B76E79] hover:bg-[#9A535E] text-white text-sm sm:text-base font-semibold tracking-wide shadow-[0_8px_24px_rgba(183,110,121,0.3)] hover:shadow-[0_12px_28px_rgba(183,110,121,0.4)] transition-all duration-200"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-[#B76E79] hover:bg-[#9A535E] text-white text-sm sm:text-base font-semibold tracking-wide shadow-[0_8px_20px_rgba(183,110,121,0.28)] hover:shadow-[0_12px_26px_rgba(183,110,121,0.38)] transition-all cursor-pointer"
                 >
-                  <span>Shop Catalog</span>
+                  <span>Explore Full Catalog</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
 
-                <Link
-                  to="/category/skincare"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white hover:bg-[#FDF1F4] text-[#292526] border border-[#E8A5B5] text-sm sm:text-base font-semibold transition-colors"
+                <a
+                  href={AMAZON_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#131921] hover:bg-[#232F3E] text-[#FFF9F7] text-sm sm:text-base font-semibold border border-[#232F3E] transition-all cursor-pointer group"
                 >
-                  <span>Explore Skincare</span>
-                </Link>
+                  <span className="w-5 h-5 rounded bg-[#FF9900] text-[#131921] flex items-center justify-center text-xs font-bold leading-none">
+                    a
+                  </span>
+                  <span>Visit Amazon Store</span>
+                  <ExternalLink className="w-3.5 h-3.5 text-[#FF9900] group-hover:translate-x-0.5 transition-transform" />
+                </a>
               </div>
 
-              {/* Trust Highlights */}
-              <div className="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs font-medium text-[#665E62]">
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="w-2 h-2 rounded-full bg-[#B76E79]" />
-                  100% Genuine Lucas Products
-                </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="w-2 h-2 rounded-full bg-[#FF9900]" />
-                  Direct Amazon Store Links
-                </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="w-2 h-2 rounded-full bg-[#2874F0]" />
-                  Prime Delivery Available
-                </span>
+              {/* Quick Category Discovery Pills */}
+              <div className="pt-2">
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#8F8489] mb-2.5">
+                  Popular Categories:
+                </p>
+                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                  {QUICK_CATEGORIES.map((cat) => (
+                    <Link
+                      key={cat.to}
+                      to={cat.to}
+                      className="px-3.5 py-1.5 rounded-full bg-white/90 hover:bg-[#FDF1F4] text-xs font-medium text-[#292526] hover:text-[#B76E79] border border-[#F3E5E0] hover:border-[#E8A5B5] transition-colors shadow-2xs"
+                    >
+                      {cat.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              {/* Four Trust Badges */}
+              <div className="pt-3 border-t border-[#F3E5E0] grid grid-cols-2 sm:grid-cols-4 gap-3 text-left">
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                  <span className="text-xs font-medium text-[#292526]">100% Genuine</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="w-4 h-4 rounded bg-[#FF9900] text-[#131921] flex items-center justify-center text-[10px] font-bold leading-none shrink-0">
+                    a
+                  </span>
+                  <span className="text-xs font-medium text-[#292526]">Amazon Verified</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Truck className="w-4 h-4 text-[#2874F0] shrink-0" />
+                  <span className="text-xs font-medium text-[#292526]">Prime Delivery</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <RotateCcw className="w-4 h-4 text-amber-600 shrink-0" />
+                  <span className="text-xs font-medium text-[#292526]">Cash on Delivery</span>
+                </div>
               </div>
             </div>
 
-            {/* Hero Product Spotlight Card */}
-            <div className="lg:col-span-6 relative">
-              <div className="relative rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(183,110,121,0.18)] border border-white bg-white p-6 sm:p-8 flex flex-col items-center justify-center">
-                <div className="relative aspect-[4/3] w-full max-w-md flex items-center justify-center">
-                  <img
-                    src="https://m.media-amazon.com/images/I/713S7fhXtDL._SL1000_.jpg"
-                    alt="Lucas Skin Care Korean Tan Removal Cream"
-                    className="max-h-full max-w-full w-auto h-auto object-contain drop-shadow-md"
-                  />
+            {/* Right Column: Interactive Multi-Product Spotlight Showcase */}
+            <div className="lg:col-span-5">
+              <div className="bg-white rounded-3xl p-5 sm:p-6 shadow-[0_16px_40px_rgba(183,110,121,0.14)] border border-[#F3E5E0] space-y-4">
+                {/* Spotlight Header with Badge & Discount */}
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDF1F4] text-xs font-bold text-[#B76E79]">
+                    <Award className="w-3.5 h-3.5" />
+                    <span>{currentHero.badge}</span>
+                  </span>
+                  <span className="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-bold text-xs border border-emerald-200">
+                    {currentHero.discount}
+                  </span>
                 </div>
 
-                {/* Floating Editorial Badge */}
-                <div className="w-full mt-4 bg-[#FFF9F7] rounded-2xl p-3.5 sm:p-4 border border-[#F3E5E0] flex items-center justify-between gap-3">
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-xl bg-[#FDF1F4] flex items-center justify-center shrink-0">
-                      <Award className="w-5 h-5 text-[#B76E79]" />
-                    </div>
-                    <div>
-                      <p className="text-[11px] font-bold uppercase tracking-wider text-[#B76E79]">
-                        Amazon Customer Favorite
-                      </p>
-                      <p className="font-serif text-sm font-semibold text-[#292526]">
-                        Korean Tan Removal Cream & Kasturi Attars
-                      </p>
-                    </div>
+                {/* Main Product Image Container */}
+                <div className="relative aspect-[4/3] rounded-2xl bg-white p-4 flex items-center justify-center border border-[#F3E5E0]/60">
+                  <img
+                    src={currentHero.image}
+                    alt={currentHero.title}
+                    className="max-h-full max-w-full w-auto h-auto object-contain transition-all duration-300 drop-shadow-sm hover:scale-105"
+                  />
+                  <div className="absolute top-3 left-3 bg-[#131921]/90 backdrop-blur-xs text-white text-[10px] font-bold px-2 py-0.5 rounded-md flex items-center gap-1">
+                    <span className="text-[#FF9900]">✓</span>
+                    <span>Amazon Fulfilled</span>
                   </div>
-                  <Link
-                    to="/product/lucas-korean-tan-removal-face-cream-200g"
-                    className="shrink-0 px-3.5 py-1.5 rounded-full bg-[#B76E79] hover:bg-[#9A535E] text-white text-xs font-semibold transition-colors"
+                </div>
+
+                {/* Product Info */}
+                <div className="space-y-1.5">
+                  <div className="flex items-center gap-2">
+                    <div className="flex items-center text-amber-500">
+                      {[...Array(5)].map((_, i) => (
+                        <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+                      ))}
+                    </div>
+                    <span className="text-xs font-semibold text-[#292526]">{currentHero.rating}</span>
+                    <span className="text-xs text-[#8F8489]">({currentHero.reviews})</span>
+                  </div>
+
+                  <h3 className="font-serif text-base sm:text-lg font-bold text-[#292526] line-clamp-1">
+                    {currentHero.title}
+                  </h3>
+                  <p className="text-xs text-[#665E62] line-clamp-1">{currentHero.tagline}</p>
+
+                  {/* Pricing */}
+                  <div className="flex items-baseline gap-2.5 pt-1">
+                    <span className="text-xl sm:text-2xl font-bold text-[#292526]">
+                      ₹{currentHero.price}
+                    </span>
+                    <span className="text-xs sm:text-sm text-[#8F8489] line-through">
+                      ₹{currentHero.originalPrice}
+                    </span>
+                    <span className="text-xs font-bold text-emerald-600">
+                      Save ₹{currentHero.originalPrice - currentHero.price}
+                    </span>
+                  </div>
+                </div>
+
+                {/* Action Buttons */}
+                <div className="grid grid-cols-2 gap-2.5 pt-1">
+                  <a
+                    href={currentHero.amazonUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#FF9900] hover:bg-[#E88B00] text-[#131921] font-bold text-xs sm:text-sm transition-colors cursor-pointer shadow-xs"
                   >
-                    View Product
+                    <span>BUY ON AMAZON</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+
+                  <Link
+                    to={currentHero.url}
+                    className="inline-flex items-center justify-center px-3 py-2.5 rounded-xl bg-[#FDF1F4] hover:bg-[#FBE2E8] text-[#B76E79] font-bold text-xs sm:text-sm transition-colors"
+                  >
+                    <span>View Details</span>
                   </Link>
+                </div>
+
+                {/* Thumbnail Switcher (4 Bestsellers) */}
+                <div className="pt-2 border-t border-[#F3E5E0]">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-[#8F8489] mb-2 text-center sm:text-left">
+                    Click to explore Lucas Bestsellers:
+                  </p>
+                  <div className="grid grid-cols-4 gap-2">
+                    {HERO_SLIDES.map((slide, idx) => {
+                      const isActive = idx === activeSlide;
+                      return (
+                        <button
+                          key={slide.id}
+                          type="button"
+                          onClick={() => setActiveSlide(idx)}
+                          className={`p-1.5 rounded-xl border text-center transition-all cursor-pointer flex flex-col items-center gap-1 ${
+                            isActive
+                              ? 'border-[#B76E79] bg-[#FDF1F4] ring-2 ring-[#B76E79]/30 shadow-xs'
+                              : 'border-[#F3E5E0] bg-white hover:border-[#E8A5B5] hover:bg-[#FFF9F7]'
+                          }`}
+                        >
+                          <div className="w-10 h-10 aspect-square flex items-center justify-center">
+                            <img
+                              src={slide.image}
+                              alt={slide.shortName}
+                              className="max-h-full max-w-full object-contain"
+                            />
+                          </div>
+                          <span
+                            className={`text-[10px] font-semibold leading-tight line-clamp-1 ${
+                              isActive ? 'text-[#B76E79]' : 'text-[#665E62]'
+                            }`}
+                          >
+                            {slide.shortName}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
               </div>
             </div>
@@ -161,7 +386,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Amazon Confidence & Trust Banner */}
+      {/* 2. AMAZON CONFIDENCE & TRUST BANNER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 sm:-mt-12 relative z-20">
         <div className="rounded-2xl sm:rounded-3xl bg-[#131921] text-white p-5 sm:p-6 shadow-xl border border-[#232F3E]">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
@@ -208,7 +433,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. SHOP BY CATEGORY */}
+      {/* 3. SHOP BY CATEGORY */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
           <div>
@@ -239,7 +464,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 3. BEST SELLING PRODUCTS */}
+      {/* 4. BEST SELLING PRODUCTS */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
           <div>
@@ -265,7 +490,7 @@ export default function Home() {
         <ProductGrid products={bestSellingProducts} columns={4} />
       </section>
 
-      {/* 4. FEATURED COLLECTION */}
+      {/* 5. FEATURED COLLECTION */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-[2rem] bg-gradient-to-br from-[#292526] via-[#352C2E] to-[#4A3238] text-white overflow-hidden shadow-xl">
           <div className="p-6 sm:p-10 lg:p-14">
@@ -303,7 +528,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. WHY SHOP WITH US */}
+      {/* 6. WHY SHOP WITH US */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
           <span className="text-xs font-bold uppercase tracking-[0.22em] text-[#B76E79]">
