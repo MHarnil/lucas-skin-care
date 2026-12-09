@@ -16,10 +16,11 @@ import categoriesData from '../data/categories.json';
 import CategoryCard from '../components/CategoryCard';
 import ProductGrid from '../components/ProductGrid';
 import ProductCard from '../components/ProductCard';
+import { OFFICIAL_STORES } from '../utils/helpers';
 import { useSEO } from '../hooks/useSEO';
 
-const AMAZON_STORE_URL =
-  'https://www.amazon.in/s?me=A3KB9SSR8RLK50&marketplaceID=A21TJRUUN4KGV';
+const AMAZON_STORE_URL = OFFICIAL_STORES[0].url;
+const AAVRE_STORE_URL = OFFICIAL_STORES[1].url;
 
 const HERO_TRIO = [
   {
@@ -73,10 +74,10 @@ const HERO_TRIO = [
 const QUICK_CATEGORY_PILLS = [
   { label: '✨ Korean De-Tan', to: '/category/skincare' },
   { label: '🌸 Kasturi Attars', to: '/category/fragrance-attar' },
-  { label: '🌿 Pain Relief', to: '/category/pain-relief-wellness' },
-  { label: '🦶 Foot Peel', to: '/category/foot-care' },
-  { label: '💄 Makeup', to: '/category/makeup' },
-  { label: '💅 Beauty Tools', to: '/category/nail-care-beauty-tools' },
+  { label: '💆 Hair Oil Combs', to: '/category/hair-scalp-care' },
+  { label: '🏠 Home & Kitchen', to: '/category/home-kitchen' },
+  { label: '🐾 Pet & Baby Care', to: '/category/pet-baby-care' },
+  { label: '🔧 Tools & Toys', to: '/category/tools-pest-toys' },
 ];
 
 const WHY_SHOP_ITEMS = [
@@ -126,8 +127,12 @@ export default function Home() {
     .slice(0, 8);
 
   const featuredCollection = productsData
-    .filter((p) => p.featured)
+    .filter((p) => p.featured && p.brand === 'Lucas SKIN CARE')
     .slice(0, 4);
+
+  const aavreShowcase = productsData
+    .filter((p) => p.brand === 'AAVRE' && p.featured)
+    .slice(0, 8);
 
   return (
     <div className="space-y-16 sm:space-y-24">
@@ -143,24 +148,27 @@ export default function Home() {
               <span className="w-4 h-4 rounded bg-[#FF9900] text-[#131921] flex items-center justify-center font-bold text-[10px] leading-none">
                 a
               </span>
-              <span>Official Lucas Skin Care Amazon Verified Storefront</span>
+              <span>Official Amazon Stores: LUCAS SKIN CARE & AAVRE</span>
               <span className="text-[#8F8489]">•</span>
               <span className="text-amber-600 font-bold flex items-center gap-1">
                 <Star className="w-3 h-3 fill-amber-500 text-amber-500" />
-                4.8★ Top Rated
+                51 Verified Products
               </span>
             </div>
 
             <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-[#292526] leading-[1.12] tracking-tight">
               Radiant Skin.{' '}
-              <span className="text-[#B76E79] italic font-semibold">Sacred Scents.</span>
+              <span className="text-[#B76E79] italic font-semibold">Sacred Scents & Smart Living.</span>
             </h1>
 
             <p className="text-sm sm:text-base lg:text-lg text-[#665E62] max-w-2xl mx-auto leading-relaxed">
-              Explore Korean sun tan removal care, handcrafted alcohol-free Kasturi solid perfumes,
-              and soothing herbal massage balms. Fulfilled directly by Amazon India with{' '}
+              Explore Korean skincare & alcohol-free Kasturi attars from{' '}
+              <strong className="text-[#292526] font-semibold">LUCAS SKIN CARE</strong> alongside
+              hair care, home organizers, pet essentials & tools from{' '}
+              <strong className="text-[#292526] font-semibold">AAVRE (THE MOUNTAIN)</strong>—all
+              with{' '}
               <strong className="text-[#292526] font-semibold">
-                Cash on Delivery (COD) & Prime Delivery
+                Cash on Delivery (COD) & Amazon Protection
               </strong>.
             </p>
 
@@ -170,7 +178,7 @@ export default function Home() {
                 to="/shop"
                 className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-[#B76E79] hover:bg-[#9A535E] text-white text-sm font-semibold tracking-wide shadow-[0_6px_20px_rgba(183,110,121,0.25)] hover:shadow-[0_10px_24px_rgba(183,110,121,0.35)] transition-all cursor-pointer"
               >
-                <span>Browse Full Catalog</span>
+                <span>Browse All 51 Products</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
 
@@ -178,13 +186,26 @@ export default function Home() {
                 href={AMAZON_STORE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#131921] hover:bg-[#232F3E] text-white text-sm font-semibold transition-all cursor-pointer group border border-[#232F3E]"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#131921] hover:bg-[#232F3E] text-white text-sm font-semibold transition-all cursor-pointer group border border-[#232F3E]"
               >
                 <span className="w-4 h-4 rounded bg-[#FF9900] text-[#131921] flex items-center justify-center text-[10px] font-bold leading-none">
                   a
                 </span>
-                <span>Open Amazon Store</span>
+                <span>Lucas Amazon Store</span>
                 <ExternalLink className="w-3.5 h-3.5 text-[#FF9900] group-hover:translate-x-0.5 transition-transform" />
+              </a>
+
+              <a
+                href={AAVRE_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white hover:bg-[#FDF1F4] text-[#292526] text-sm font-semibold transition-all cursor-pointer group border border-[#E8A5B5]"
+              >
+                <span className="w-4 h-4 rounded bg-[#FF9900] text-[#131921] flex items-center justify-center text-[10px] font-bold leading-none">
+                  a
+                </span>
+                <span>AAVRE / The Mountain Store</span>
+                <ExternalLink className="w-3.5 h-3.5 text-[#B76E79] group-hover:translate-x-0.5 transition-transform" />
               </a>
             </div>
 
@@ -402,7 +423,7 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-5">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5">
           {categoriesData.map((category) => (
             <CategoryCard
               key={category.slug}
@@ -410,6 +431,71 @@ export default function Home() {
               productCount={categoryCounts[category.name] || category.itemCount}
             />
           ))}
+        </div>
+      </section>
+
+      {/* 3.5 OFFICIAL AMAZON BRAND STORES SHOWCASE */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center max-w-2xl mx-auto mb-8">
+          <span className="text-xs font-bold uppercase tracking-[0.22em] text-[#B76E79]">
+            2 Official Amazon India Storefronts
+          </span>
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#292526] mt-1.5">
+            Shop by Official Store
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {OFFICIAL_STORES.map((store) => {
+            const count = productsData.filter((p) => p.merchantId === store.id).length;
+            return (
+              <div
+                key={store.id}
+                className="rounded-3xl bg-white border border-[#F3E5E0] hover:border-[#E8A5B5] p-6 sm:p-8 shadow-sm flex flex-col justify-between gap-6 transition-all"
+              >
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between gap-2 flex-wrap">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#131921] text-white text-xs font-bold">
+                      <span className="w-4 h-4 rounded bg-[#FF9900] text-[#131921] flex items-center justify-center text-[10px] font-black leading-none">
+                        a
+                      </span>
+                      <span>Seller ID: {store.id}</span>
+                    </span>
+                    <span className="px-3 py-1 rounded-full bg-[#FDF1F4] text-[#B76E79] text-xs font-bold">
+                      {count} Products Live
+                    </span>
+                  </div>
+
+                  <h3 className="font-serif text-2xl font-bold text-[#292526]">
+                    {store.sellerName}{' '}
+                    <span className="text-base font-sans font-semibold text-[#B76E79]">
+                      • {store.brand}
+                    </span>
+                  </h3>
+                  <p className="text-sm text-[#665E62]">{store.tagline}</p>
+                </div>
+
+                <div className="flex flex-wrap gap-3 pt-2">
+                  <Link
+                    to={`/shop?brand=${encodeURIComponent(store.brand)}`}
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#B76E79] hover:bg-[#9A535E] text-white text-xs sm:text-sm font-semibold transition-colors"
+                  >
+                    <span>Browse {store.brand} Catalog</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                  <a
+                    href={store.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#FF9900] hover:bg-[#E88B00] text-[#131921] text-xs sm:text-sm font-bold transition-colors"
+                  >
+                    <span>Open Amazon Storefront</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              </div>
+            );
+          })}
         </div>
       </section>
 
@@ -475,6 +561,33 @@ export default function Home() {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* 5.5 AAVRE (THE MOUNTAIN STORE) SHOWCASE */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
+          <div>
+            <span className="text-xs font-bold uppercase tracking-[0.22em] text-[#B76E79]">
+              THE MOUNTAIN • Brand: AAVRE
+            </span>
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#292526] mt-1.5">
+              Hair Care, Home & Everyday Essentials
+            </h2>
+            <p className="text-sm text-[#665E62] mt-1.5 max-w-xl">
+              Discover 33 practical essentials from our official AAVRE Amazon India storefront—crystal
+              hair oil applicator combs, fridge & kitchen organizers, pet disposal dispensers, tools & toys.
+            </p>
+          </div>
+          <Link
+            to="/shop?brand=AAVRE"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-[#E8A5B5] hover:bg-[#B76E79] hover:text-white hover:border-[#B76E79] text-sm font-semibold text-[#292526] transition-all self-start sm:self-auto"
+          >
+            <span>Explore All 33 AAVRE Items</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
+
+        <ProductGrid products={aavreShowcase} columns={4} />
       </section>
 
       {/* 6. WHY SHOP WITH US */}

@@ -1,8 +1,8 @@
 import { useEffect } from 'react';
 
-const DEFAULT_TITLE = 'LUCAS SKIN CARE | Official Amazon Catalog';
+const DEFAULT_TITLE = 'LUCAS SKIN CARE & AAVRE | Official Amazon Catalog';
 const DEFAULT_DESCRIPTION =
-  'Official catalog of Lucas Skin Care — Korean De-Tan skincare, Kasturi paste attars, Japanese soothing pain relief massage gels, and foot care masks. Shop directly on Amazon.';
+  'Official catalog of Lucas Skin Care & AAVRE (THE MOUNTAIN) — Korean De-Tan skincare, Kasturi paste attars, hair oil applicators, kitchen organizers, and pet care essentials. Shop directly on Amazon.';
 
 function setMetaTag(selector, attrName, attrValue, content) {
   let element = document.querySelector(selector);
@@ -22,7 +22,7 @@ export function useSEO({
   productData = null,
 }) {
   useEffect(() => {
-    const fullTitle = title ? `${title} | LUCAS SKIN CARE` : DEFAULT_TITLE;
+    const fullTitle = title ? `${title} | LUCAS & AAVRE Official Store` : DEFAULT_TITLE;
     document.title = fullTitle;
 
     setMetaTag('meta[name="description"]', 'name', 'description', description);

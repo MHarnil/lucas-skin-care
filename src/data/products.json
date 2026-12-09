@@ -36,7 +36,9 @@
     "rating": 4.8,
     "reviewsCount": 22,
     "isBestSeller": true,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 2,
@@ -75,7 +77,9 @@
     "rating": 4.9,
     "reviewsCount": 18,
     "isBestSeller": true,
-    "isNew": true
+    "isNew": true,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 3,
@@ -114,7 +118,9 @@
     "rating": 4.8,
     "reviewsCount": 35,
     "isBestSeller": true,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 4,
@@ -153,7 +159,9 @@
     "rating": 4.7,
     "reviewsCount": 28,
     "isBestSeller": false,
-    "isNew": true
+    "isNew": true,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 5,
@@ -192,7 +200,9 @@
     "rating": 4.8,
     "reviewsCount": 42,
     "isBestSeller": true,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 6,
@@ -231,7 +241,9 @@
     "rating": 4.9,
     "reviewsCount": 64,
     "isBestSeller": true,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 7,
@@ -270,7 +282,9 @@
     "rating": 4.8,
     "reviewsCount": 51,
     "isBestSeller": true,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 8,
@@ -309,7 +323,9 @@
     "rating": 4.7,
     "reviewsCount": 29,
     "isBestSeller": false,
-    "isNew": true
+    "isNew": true,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 9,
@@ -348,7 +364,9 @@
     "rating": 4.8,
     "reviewsCount": 38,
     "isBestSeller": true,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 10,
@@ -386,7 +404,9 @@
     "rating": 4.7,
     "reviewsCount": 24,
     "isBestSeller": false,
-    "isNew": true
+    "isNew": true,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 11,
@@ -424,7 +444,9 @@
     "rating": 4.8,
     "reviewsCount": 31,
     "isBestSeller": true,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 12,
@@ -462,7 +484,9 @@
     "rating": 4.7,
     "reviewsCount": 19,
     "isBestSeller": false,
-    "isNew": true
+    "isNew": true,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 13,
@@ -501,7 +525,9 @@
     "rating": 4.8,
     "reviewsCount": 45,
     "isBestSeller": true,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 14,
@@ -540,7 +566,9 @@
     "rating": 4.7,
     "reviewsCount": 16,
     "isBestSeller": false,
-    "isNew": true
+    "isNew": true,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 15,
@@ -579,7 +607,9 @@
     "rating": 4.8,
     "reviewsCount": 26,
     "isBestSeller": false,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 16,
@@ -617,7 +647,9 @@
     "rating": 4.9,
     "reviewsCount": 49,
     "isBestSeller": false,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 17,
@@ -655,7 +687,9 @@
     "rating": 4.8,
     "reviewsCount": 33,
     "isBestSeller": false,
-    "isNew": true
+    "isNew": true,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
   },
   {
     "id": 18,
@@ -693,6 +727,1241 @@
     "rating": 4.8,
     "reviewsCount": 57,
     "isBestSeller": true,
-    "isNew": false
+    "isNew": false,
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50"
+  },
+  {
+    "id": 19,
+    "name": "Crystal Liquid Guide Comb, Refillable Hair Oil & Scalp Serum Applicator Brush (Transparent)",
+    "slug": "aavre-crystal-liquid-guide-comb-hair-oil-applicator-transparent",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Hair & Scalp Care",
+    "price": 329,
+    "originalPrice": 699,
+    "discount": 53,
+    "images": [
+      "https://m.media-amazon.com/images/I/61Z5+zykdlL._SL1000_.jpg"
+    ],
+    "shortDescription": "Refillable crystal hair oil & scalp serum applicator brush with 7 roller-ball teeth and dropper.",
+    "description": "Deliver hair oils, minoxidil, and botanical scalp serums directly to hair roots without oily hands or product waste. Designed with 7 smooth roller-ball metal teeth and a visible crystal liquid tank, this guide comb gently massages the scalp while evenly distributing liquid nourishment.",
+    "features": [
+      "7 precision roller-ball applicator teeth deliver oil directly to scalp roots",
+      "Mess-free, leak-proof refillable transparent reservoir with measuring markings",
+      "Includes measuring pipette dropper for accurate serum filling",
+      "Stimulates blood circulation with gentle root massage",
+      "Washable, travel-ready compact design with protective cap"
+    ],
+    "specifications": {
+      "Type": "Scalp Oil & Serum Applicator Comb",
+      "Color": "Transparent Crystal",
+      "Teeth": "7 Rolling Ball Tips",
+      "Included": "Applicator Comb, Dropper & Protective Cap",
+      "Country of Origin": "India",
+      "Ideal For": "Men & Women Hair Growth Care"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTPTQV65",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 20,
+    "name": "Crystal Liquid Guide Comb, Hair Oil & Serum Scalp Applicator Brush (White)",
+    "slug": "aavre-crystal-liquid-guide-comb-hair-oil-applicator-white",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Hair & Scalp Care",
+    "price": 299,
+    "originalPrice": 1400,
+    "discount": 79,
+    "images": [
+      "https://m.media-amazon.com/images/I/61XHtg4g3lL._SL1000_.jpg"
+    ],
+    "shortDescription": "Precision scalp massager & liquid oil dispenser comb with roller ball teeth and dropper.",
+    "description": "Upgrade your hair oiling ritual with the AAVRE Crystal Guide Comb in clean white finish. Engineered to glide smoothly through hair partitions, its metal rolling tips release controlled drops of essential oils or scalp serums straight onto the scalp without soaking hair strands.",
+    "features": [
+      "Controlled liquid release minimizes hair oil wastage",
+      "Smooth rolling ball massage teeth soothe scalp tension",
+      "Easy-to-refill wide opening with included pipette dropper",
+      "Works with hair oils, tonics, essences, and herbal serums",
+      "Compact handheld shape for effortless everyday grooming"
+    ],
+    "specifications": {
+      "Type": "Liquid Guide Comb Massager",
+      "Color": "Transparent White",
+      "Material": "ABS + Stainless Steel Roller Balls",
+      "Country of Origin": "India",
+      "Ideal For": "Scalp Oiling & Serum Application"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTPZ3SGG",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 21,
+    "name": "Refillable Hair Oil Applicator Comb with 7 Metal Roller Ball Tips (Clear & Gold)",
+    "slug": "aavre-refillable-hair-oil-applicator-comb-clear-gold",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Hair & Scalp Care",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/51YXag3L5WL._SL1000_.jpg"
+    ],
+    "shortDescription": "Clear & gold luxury scalp serum dispenser brush with 7 metal roller balls and protective cap.",
+    "description": "Designed in an elegant clear and gold accent finish, this AAVRE scalp serum applicator ensures zero dripping and pinpoint root nourishment. Simply fill the transparent chamber using the dropper, press lightly, and glide across your scalp.",
+    "features": [
+      "7 gold-accented metal roller balls for smooth scalp gliding",
+      "Ergonomic grip with transparent fluid gauge",
+      "Includes dropper and hygienic dust-proof cap",
+      "Keeps hands clean and prevents greasy pillows",
+      "Ideal for onion oil, rosemary water, and hair growth serums"
+    ],
+    "specifications": {
+      "Type": "Scalp Serum Dispenser Brush",
+      "Color": "Clear & Gold",
+      "Features": "7 Metal Roller Balls, Dropper Included",
+      "Country of Origin": "India",
+      "Ideal For": "Unisex Hair Care"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQGFTT4",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 22,
+    "name": "Clip-On Refrigerator Side Door Storage Organizer Bins – Hanging Fridge Holder (White)",
+    "slug": "aavre-clip-on-refrigerator-side-door-organizer-bins-white",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 249,
+    "originalPrice": 599,
+    "discount": 58,
+    "images": [
+      "https://m.media-amazon.com/images/I/710N6aZ8BlL._SL1000_.jpg"
+    ],
+    "shortDescription": "Space-saving clip-on fridge door storage organizer bins for condiments, sauces, sachets & cosmetics.",
+    "description": "Maximize unused refrigerator door space instantly without tools or adhesives. These thickened polypropylene clip-on storage bins hook securely onto standard fridge door shelf rims to neatly organize sauce packets, mini jars, skincare serums, or kitchen sachets.",
+    "features": [
+      "Instant tool-free clip-on installation onto fridge shelf rims",
+      "Thickened, durable BPA-free polypropylene plastic",
+      "Slideable and repositionable for flexible fridge organization",
+      "Great for condiments, butter cubes, sachets, or chilled cosmetics",
+      "Easy-clean smooth white finish"
+    ],
+    "specifications": {
+      "Type": "Clip-On Fridge Storage Bin",
+      "Color": "White",
+      "Material": "BPA-Free Thickened Polypropylene",
+      "Installation": "Tool-Free Clip-On",
+      "Country of Origin": "India",
+      "Ideal For": "Refrigerator Door, Kitchen, Vanity"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQLVHD5",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 23,
+    "name": "Expandable Clip-On Refrigerator Door Storage Organizer & Shelf Divider (Pack of 4, White)",
+    "slug": "aavre-expandable-clip-on-fridge-door-divider-pack-of-4",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/51PCHVegbvL._SL1000_.jpg"
+    ],
+    "shortDescription": "Pack of 4 adjustable clip-on fridge side door shelf dividers for bottles, jars & packets.",
+    "description": "Stop fridge door bottles from tipping over every time you open the refrigerator. This Pack of 4 adjustable clip-on shelf dividers slides along door racks to create custom compartments for tall bottles, milk cartons, sauce pouches, and jars.",
+    "features": [
+      "Value Pack of 4 clip-on refrigerator shelf dividers",
+      "Prevents bottles and jars from sliding or falling when opening doors",
+      "Flexible placement — clips and slides smoothly without tools",
+      "Also works on pantry shelves, wardrobe racks, and desk trays",
+      "Washable food-safe white plastic"
+    ],
+    "specifications": {
+      "Type": "Fridge Door Shelf Divider",
+      "Quantity": "Pack of 4",
+      "Color": "White",
+      "Material": "Food-Grade PP Plastic",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQM4Q2L",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 24,
+    "name": "3-Compartment White Ribbed Kitchen Utensil Holder with Base Tray (Grey)",
+    "slug": "aavre-3-compartment-ribbed-utensil-holder-grey",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61cnhV75JcL._SL1000_.jpg"
+    ],
+    "shortDescription": "Modern ribbed 3-compartment cutlery & cooking tool organizer stand with removable grey base tray.",
+    "description": "Declutter your kitchen countertop or dining table with this sleek 3-compartment fluted utensil caddy. The upright vertical slots separate spoons, forks, knives, and ladles cleanly while a detachable grey drip tray keeps countertops dry.",
+    "features": [
+      "3 spacious vertical compartments for sorted cutlery & utensils",
+      "Removable self-draining base tray catches excess water",
+      "Modern fluted ribbed exterior complements any kitchen decor",
+      "Also doubles as a stylish vanity brush or stationery holder",
+      "Easy to disassemble and wash"
+    ],
+    "specifications": {
+      "Type": "Countertop Cutlery & Utensil Holder",
+      "Compartments": "3 Slots",
+      "Color": "White & Grey Tray",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTK713YF",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 25,
+    "name": "3-Compartment White Ribbed Kitchen Utensil Holder with Base Tray (Brown)",
+    "slug": "aavre-3-compartment-ribbed-utensil-holder-brown",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/617Jio8TPGL._SL1000_.jpg"
+    ],
+    "shortDescription": "Fluted 3-slot kitchen cutlery & tool organizer caddy with warm brown draining base tray.",
+    "description": "Combine everyday functionality with warm modern aesthetics. Featuring three deep ribbed holders mounted on a sturdy detachable brown drain base, this cutlery stand keeps spoons, spatulas, chopsticks, and whisks upright, dry, and neatly accessible.",
+    "features": [
+      "3 dedicated slots keep spoons, forks, and knives neatly separated",
+      "Warm brown drip base prevents water puddles on slabs",
+      "Lightweight yet stable anti-tip footprint",
+      "Detachable design for quick, thorough cleaning"
+    ],
+    "specifications": {
+      "Type": "Kitchen Utensil Caddy",
+      "Compartments": "3 Slots",
+      "Color": "White & Brown Tray",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTK4SNWZ",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 26,
+    "name": "3-Compartment White Ribbed Cutlery Holder Stand with Self-Draining Base Tray",
+    "slug": "aavre-3-compartment-white-ribbed-cutlery-holder-stand",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61ECDuTbLJL._SL1000_.jpg"
+    ],
+    "shortDescription": "Multipurpose kitchen countertop & dining table organizer for spoons, forks, knives & chopsticks.",
+    "description": "Keep freshly washed cutlery organized and hygienic with this self-draining 3-compartment stand. Perforated bottom slots allow water to drain cleanly into the removable base tray, keeping your dining table or kitchen counter tidy.",
+    "features": [
+      "Self-draining vented compartments speed up air drying",
+      "3 tall holders accommodate spoons, forks, knives & cooking tools",
+      "Removable base tray makes water disposal effortless",
+      "Durable, stain-resistant ribbed plastic build"
+    ],
+    "specifications": {
+      "Type": "Self-Draining Cutlery Stand",
+      "Compartments": "3 Compartments",
+      "Color": "White",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTJYS6N1",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 27,
+    "name": "3-Compartment Detachable Plastic Cutlery Holder Stand with Drain Tray",
+    "slug": "aavre-3-compartment-detachable-cutlery-holder-stand",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/612P8NmaCnL._SL1000_.jpg"
+    ],
+    "shortDescription": "Detachable 3-compartment cutlery drying & dining organizer rack with integrated drain base.",
+    "description": "Built for everyday Indian kitchens, this detachable 3-compartment cutlery stand neatly organizes dining flatware and prep tools while ensuring water never pools inside the holder.",
+    "features": [
+      "Fully detachable cups lift off the base tray for easy washing",
+      "Compact countertop footprint saves precious slab space",
+      "Ideal for kitchen counters, dining tables, and hostel rooms"
+    ],
+    "specifications": {
+      "Type": "Detachable Cutlery Organizer",
+      "Compartments": "3 Slots",
+      "Material": "Virgin ABS/PP Plastic",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTFH9WNS",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 28,
+    "name": "3-Compartment Plastic Cutlery Holder Stand with Draining Tray Base (Yellow)",
+    "slug": "aavre-3-compartment-cutlery-holder-stand-yellow",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 399,
+    "originalPrice": 799,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/519bZwU-l6L._SL1000_.jpg"
+    ],
+    "shortDescription": "Bright yellow & white 3-compartment cutlery organizer caddy with draining tray base.",
+    "description": "Add a cheerful pop of color to your kitchen or dining table. This 3-compartment detachable cutlery caddy holds flatware upright on a ventilated yellow draining base tray for clean, organized storage.",
+    "features": [
+      "Vibrant yellow & white two-tone modern kitchen design",
+      "3 separate holders for spoons, forks, and knives",
+      "Removable draining base tray prevents moisture buildup",
+      "Sturdy and easy to rinse clean"
+    ],
+    "specifications": {
+      "Type": "Cutlery Organizer Caddy",
+      "Color": "White & Yellow",
+      "Compartments": "3 Slots",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTP8JQCH",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 29,
+    "name": "Glass Overnight Oats Jar with Airtight Lid & Spoon – 350ml Mason Jar (Grey)",
+    "slug": "aavre-glass-overnight-oats-jar-airtight-lid-spoon-350ml-grey",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/619lq-r+0dL._SL1000_.jpg"
+    ],
+    "shortDescription": "350ml leakproof wide-mouth glass mason jar with airtight lid & stainless spoon (Grey).",
+    "description": "Enjoy fresh overnight oats, chia pudding, yogurt parfaits, or salad jars on the go. Made with thick food-grade clear glass, this 350ml jar includes a leak-proof silicone-gasket screw lid and a convenient side spoon holder with stainless steel spoon.",
+    "features": [
+      "350ml food-grade clear glass mason jar with wide mouth",
+      "100% leak-proof airtight lid keeps breakfasts fresh overnight",
+      "Includes reusable stainless steel spoon & silicone side holder",
+      "Ideal for office lunches, gym meal prep, oats & chia pudding",
+      "Dishwasher-safe glass jar and easy to clean"
+    ],
+    "specifications": {
+      "Type": "Overnight Oats & Meal Prep Jar",
+      "Capacity": "350ml",
+      "Color": "Grey Lid",
+      "Material": "Food-Grade Glass + Stainless Steel Spoon",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTHYVSGL",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 30,
+    "name": "Glass Overnight Oats Jar with Airtight Lid & Spoon (350ml) Meal Prep Container",
+    "slug": "aavre-glass-overnight-oats-jar-spoon-350ml-meal-prep",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/71JpLVHI+bL._SL1000_.jpg"
+    ],
+    "shortDescription": "350ml airtight glass breakfast mason jar with attached spoon holder for muesli, cereal & parfaits.",
+    "description": "Craft healthy grab-and-go breakfasts effortlessly. The wide-mouth opening makes layering muesli, fruits, and Greek yogurt simple, while the tight-seal ribbed lid and attached spoon loop ensure zero spills inside your bag.",
+    "features": [
+      "Wide-mouth design for easy filling and direct eating",
+      "Silicone gasket seal prevents liquid leaks during commute",
+      "Built-in side loop holds the matching stainless spoon securely",
+      "Perfect portion size (350ml) for oats, yogurt & salads"
+    ],
+    "specifications": {
+      "Type": "Glass Breakfast & Oats Container",
+      "Capacity": "350ml",
+      "Included": "Glass Jar, Airtight Lid, Spoon Holder & Spoon",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTFBYRYP",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 31,
+    "name": "3-Layer Egg Storage Container for Fridge, 36 Grids Stackable Egg Holder Box (Blue)",
+    "slug": "aavre-3-layer-egg-storage-container-36-grids-blue",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/71eWpAcc96L._SL1000_.jpg"
+    ],
+    "shortDescription": "36-egg 3-layer stackable BPA-free transparent fridge egg organizer box with lid & carry handle.",
+    "description": "Safely store up to 36 eggs while reclaiming refrigerator shelf space. This 3-tier transparent organizer keeps each egg cushioned in individual grooves, protected by snap-lock side latches and a foldable top carry handle.",
+    "features": [
+      "Holds up to 36 eggs securely across 3 stackable tray tiers",
+      "Crystal-clear BPA-free plastic lets you check egg stock at a glance",
+      "Snap-lock protective lid with fold-flat carry handle",
+      "Cushioned individual egg grooves prevent cracking and rolling"
+    ],
+    "specifications": {
+      "Type": "3-Tier Egg Storage Box",
+      "Capacity": "36 Eggs (3 Layers x 12)",
+      "Color": "Transparent Blue",
+      "Material": "BPA-Free Food-Grade Plastic",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTK3J5J5",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 32,
+    "name": "2-Layer Egg Storage Container for Fridge, 24 Grids Stackable Tray with Handle (Blue)",
+    "slug": "aavre-2-layer-egg-storage-container-24-eggs-blue",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/615UOuygFEL._SL1000_.jpg"
+    ],
+    "shortDescription": "24-egg 2-layer stackable refrigerator egg holder container with locking lid & carry handle.",
+    "description": "Compact 2-layer fridge egg tray ideal for smaller families and modular refrigerator shelves. Protects 24 eggs in individual slots with a dust-proof locking lid and handy carry handle.",
+    "features": [
+      "Compact 2-tier storage capacity for 24 eggs",
+      "Clear transparent walls for instant inventory visibility",
+      "Locking lid prevents accidental spills and fridge odors",
+      "Stackable vertical footprint saves fridge space"
+    ],
+    "specifications": {
+      "Type": "2-Tier Egg Storage Tray",
+      "Capacity": "24 Eggs (2 Layers x 12)",
+      "Color": "Blue",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTJY8VK9",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 33,
+    "name": "Cellulose Sponge Wipes for Kitchen Cleaning, Reusable Lint-Free Dishcloths (Pack of 10)",
+    "slug": "aavre-cellulose-sponge-wipes-kitchen-cleaning-pack-of-10",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61UalVojFYL._SL1000_.jpg"
+    ],
+    "shortDescription": "Super-absorbent, biodegradable reusable cellulose sponge wipes for slabs, stoves, glass & tables.",
+    "description": "Clean spills in a single swipe without streaks or lint. Crafted from natural wood-pulp cellulose, these eco-friendly sponge wipes absorb up to 10x their own weight in water and dry rapidly to stay odour-free.",
+    "features": [
+      "Pack of 10 color-coded wipes for kitchen slabs, glass & dining",
+      "Absorbs up to 10x its weight in liquid spills effortlessly",
+      "100% lint-free and scratch-free on delicate granite & steel surfaces",
+      "Biodegradable plant cellulose dries fast to prevent bad smells",
+      "Reusable and machine/hand washable for long life"
+    ],
+    "specifications": {
+      "Type": "Cellulose Kitchen Sponge Wipes",
+      "Quantity": "Pack of 10",
+      "Material": "Biodegradable Natural Cellulose",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTPMG4PR",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 34,
+    "name": "12 Inch Foldable Plastic Step Stool with Carry Handle (Brown & Beige)",
+    "slug": "aavre-12-inch-foldable-step-stool-brown-beige",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 449,
+    "originalPrice": 999,
+    "discount": 55,
+    "images": [
+      "https://m.media-amazon.com/images/I/71iGb2uGNtL._SL1000_.jpg"
+    ],
+    "shortDescription": "Heavy-duty 12-inch non-slip portable folding step stool with pop-up carry handle for adults & kids.",
+    "description": "Reach high kitchen cabinets, organize closets, or enjoy sturdy seating anywhere. Engineered from heavy-duty honeycomb reinforced plastic, this 12-inch folding stool snaps open in one second and folds flat to tuck away behind doors or under beds.",
+    "features": [
+      "Heavy-duty honeycomb structural build supports adults & kids",
+      "Anti-slip textured standing surface & grip feet for safety",
+      "Folds completely flat in 1 second with built-in carry handle",
+      "Rounded safety corners prevent bumps and scrapes",
+      "Multipurpose for kitchen, bathroom, car boot & camping"
+    ],
+    "specifications": {
+      "Type": "Foldable Step Stool",
+      "Height": "12 Inch (Approx. 30 cm)",
+      "Color": "Brown & Beige",
+      "Material": "Heavy-Duty Virgin Plastic",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTFRGR4N",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 35,
+    "name": "Foldable Plastic Step Stool with Carry Handle – Heavy-Duty Non-Slip (Brown)",
+    "slug": "aavre-foldable-plastic-step-stool-heavy-duty-brown",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 459,
+    "originalPrice": 899,
+    "discount": 49,
+    "images": [
+      "https://m.media-amazon.com/images/I/61BVlP0ZWpL._SL1000_.jpg"
+    ],
+    "shortDescription": "Portable heavy-duty non-slip folding foot stool in classic brown for kitchen, bath & outdoor use.",
+    "description": "Built for reliable daily support around the home and outdoors. Its space-saving collapsible frame opens effortlessly and features anti-skid rubberized dots across the top platform for secure footing.",
+    "features": [
+      "Space-saving slim fold fits beside washing machines or cupboards",
+      "Integrated carry handle automatically pops up when folded",
+      "Non-skid surface dots for confident standing",
+      "Weather-resistant plastic suitable for indoor & outdoor use"
+    ],
+    "specifications": {
+      "Type": "Portable Folding Foot Stool",
+      "Color": "Brown",
+      "Material": "Reinforced Plastic",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTFDGZQX",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 36,
+    "name": "12 Inch Foldable Plastic Step Stool with Carry Handle, Heavy Duty (Brown)",
+    "slug": "aavre-12-inch-foldable-step-stool-heavy-duty-brown",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 499,
+    "originalPrice": 999,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/619OKRHW6BL._SL1000_.jpg"
+    ],
+    "shortDescription": "Extra-sturdy 12 inch collapsible stool with non-slip platform and carry handle for kitchen & home.",
+    "description": "Get extra elevation safely in your kitchen, pantry, or balcony. Designed with reinforced lock hinges and rounded child-safe corners, this 12-inch folding stool collapses flat for effortless portability.",
+    "features": [
+      "12-inch convenient stepping and sitting height",
+      "Reinforced hinge design keeps legs locked safely under weight",
+      "One-hand fold with automatic pop-up handle",
+      "Stain-resistant wipe-clean surface"
+    ],
+    "specifications": {
+      "Type": "12 Inch Heavy-Duty Folding Stool",
+      "Color": "Brown",
+      "Height": "12 Inches",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTFM3FHG",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 37,
+    "name": "12 Inch Foldable Plastic Step Stool for Kids & Adults (Brown & Beige, Pack of 1)",
+    "slug": "aavre-12-inch-foldable-step-stool-kids-adults-brown-beige",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 399,
+    "originalPrice": 799,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61-mLazwNxL._SL1000_.jpg"
+    ],
+    "shortDescription": "Affordable 12-inch portable folding stool with carry handle & non-slip top for everyday use.",
+    "description": "Practical, lightweight, and compact — this folding 12-inch stool helps kids reach bathroom sinks and helps adults access top kitchen shelves effortlessly.",
+    "features": [
+      "Dual-tone Brown & Beige textured non-slip top",
+      "Safe rounded corners suitable for children and seniors",
+      "Folds flat in seconds for slim storage",
+      "Easy carry handle for travel, picnics & daily chores"
+    ],
+    "specifications": {
+      "Type": "Foldable Step Stool",
+      "Height": "12 Inches",
+      "Color": "Brown & Beige",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTFJ3ZRB",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 38,
+    "name": "12 Inch Foldable Plastic Step Stool – Heavy Duty Portable Stool (Brown & Beige)",
+    "slug": "aavre-12-inch-heavy-duty-portable-step-stool-brown-beige",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 399,
+    "originalPrice": 799,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61KJI9zFFBL._SL1000_.jpg"
+    ],
+    "shortDescription": "Compact collapsible plastic foot stool with non-slip top for kitchen, bathroom, bedroom & outdoor.",
+    "description": "A versatile everyday helper around the house. Whether reaching wardrobe shelves, gardening on the balcony, or helping kids brush at the basin, it unfolds in a flash and stores cleanly away.",
+    "features": [
+      "Sturdy honeycomb frame with non-slip grip base",
+      "Convenient carry handle for effortless portability",
+      "Ideal for kitchens, bathrooms, balconies & road trips"
+    ],
+    "specifications": {
+      "Type": "Collapsible Utility Step Stool",
+      "Height": "12 Inches",
+      "Color": "Brown & Beige",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTFPR5J5",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 39,
+    "name": "Pet Waste Disposal Bags with Dispenser Holder & Carabiner Leash Clip (Green)",
+    "slug": "aavre-pet-waste-disposal-bags-dispenser-carabiner-green",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61Tb3uObEKL._SL1000_.jpg"
+    ],
+    "shortDescription": "Leak-proof hygienic dog poop bag dispenser capsule with carabiner leash clip for walking & travel.",
+    "description": "Make daily dog walks cleaner and stress-free. This sleek green dispenser clips right onto any dog leash, belt loop, or stroller with its carabiner hook and dispenses thick, leak-proof waste bags one-handed.",
+    "features": [
+      "Includes matching capsule dispenser with durable carabiner clip",
+      "Extra-thick, tear-resistant & leak-proof waste bags",
+      "Twist-open dispenser reloads refill rolls in seconds",
+      "Ideal for dog walking, travel, parks & home use"
+    ],
+    "specifications": {
+      "Type": "Pet Waste Bag Dispenser Set",
+      "Color": "Green",
+      "Attachment": "Carabiner Leash Clip",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTPGQHJJ",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 40,
+    "name": "Portable Diaper Disposal Bag Dispenser Refill Rolls – Leak Proof & Odor Control (6 Rolls)",
+    "slug": "aavre-portable-diaper-disposal-bag-refill-6-rolls",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 199,
+    "originalPrice": 399,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61hRzQhydmL._SL1000_.jpg"
+    ],
+    "shortDescription": "6 refill rolls of leak-proof, odor-control disposable bags for baby diapers & pet waste.",
+    "description": "Stay prepared wherever you travel with baby or pets. These 6 compact refill rolls lock away unpleasant odors inside thick, tear-proof disposable bags—perfect for diaper bags, strollers, cars, and pet dispensers.",
+    "features": [
+      "Pack of 6 compact refill rolls fits standard pocket dispensers",
+      "Strong odor-lock seal keeps diaper bags and cars fresh",
+      "Easy-tear perforated seams for fast one-handed separation",
+      "Dual purpose for dirty baby diapers and dog waste"
+    ],
+    "specifications": {
+      "Type": "Diaper & Waste Disposal Refill Rolls",
+      "Quantity": "6 Rolls",
+      "Features": "Leak Proof, Odor Control",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQ2SFJD",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 41,
+    "name": "Portable Diaper Disposal Bag Dispenser with Refill Roll (1 Dispenser + 1 Roll)",
+    "slug": "aavre-portable-diaper-disposal-bag-1-dispenser-1-roll",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 199,
+    "originalPrice": 399,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/51K8qoby0zL._SL1000_.jpg"
+    ],
+    "shortDescription": "Clip-on travel dispenser case + 1 leak-proof odor-control disposal bag roll for diapers & pets.",
+    "description": "Attach hygiene right to your baby stroller or backpack. This lightweight clip-on dispenser keeps soiled diapers and pet waste hygienically sealed on the move without taking up bag space.",
+    "features": [
+      "Includes 1 clip-on travel dispenser + 1 starter bag roll",
+      "Clips securely to diaper bags, strollers, or dog leashes",
+      "Hygienic leak-proof & odor-blocking bag material"
+    ],
+    "specifications": {
+      "Type": "Portable Disposal Bag Dispenser",
+      "Quantity": "1 Dispenser + 1 Roll",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQ1YRLV",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 42,
+    "name": "Portable Diaper Disposal Bag Dispenser with Refill Rolls (1 Dispenser + 2 Rolls)",
+    "slug": "aavre-portable-diaper-disposal-bag-1-dispenser-2-rolls",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 249,
+    "originalPrice": 599,
+    "discount": 58,
+    "images": [
+      "https://m.media-amazon.com/images/I/51X0R8RrwjL._SL1000_.jpg"
+    ],
+    "shortDescription": "Travel-friendly clip-on waste bag dispenser with 2 odor-control refill rolls for baby & pet care.",
+    "description": "Starter combo featuring a sturdy clip-on capsule dispenser plus two extra refill rolls of leak-proof disposal bags. An indispensable companion for parents on outings and daily pet walks.",
+    "features": [
+      "Combo includes 1 Clip-On Dispenser + 2 Refill Rolls",
+      "Locks away odor and moisture hygienically",
+      "Lightweight, washable dispenser shell"
+    ],
+    "specifications": {
+      "Type": "Disposal Bag Dispenser Combo",
+      "Quantity": "1 Dispenser + 2 Rolls",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTPZXR3V",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 43,
+    "name": "Dog Poop Bags Refill Rolls with Cute Paw Print Design (8 Rolls, Multicolor)",
+    "slug": "aavre-dog-poop-bags-paw-print-8-rolls-multicolor",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/71wQBmjEdCL._SL1000_.jpg"
+    ],
+    "shortDescription": "8 multicolor refill rolls of extra-thick paw-print leak-proof waste bags for dogs, puppies & cats.",
+    "description": "Stock up for months of clean walks with 8 vibrant paw-print waste pickup rolls. Extra-thick construction prevents tears and messy leaks while clear tear lines ensure quick bag separation.",
+    "features": [
+      "8 multicolor refill rolls with cute paw-print pattern",
+      "Extra-thick plastic prevents punctures and leaks",
+      "Fits all standard leash capsule dispensers",
+      "Easy-open top edge and perforated tear line"
+    ],
+    "specifications": {
+      "Type": "Dog Poop Bag Refill Rolls",
+      "Quantity": "8 Rolls",
+      "Design": "Multicolor Paw Print",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTPQ6ZNQ",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 44,
+    "name": "Pet Waste Bags with Portable Dispenser, Multicolor Dog Poop Bag Holder",
+    "slug": "aavre-pet-waste-bags-portable-dispenser-multicolor",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61Mr1+k1z6L._SL1000_.jpg"
+    ],
+    "shortDescription": "Convenient dog walking poop bag holder dispenser with multicolor waste pickup refill rolls.",
+    "description": "Everything needed for clean, responsible pet parenting in one value kit. Clip the compact holder directly onto your dog collar, harness, or walking leash and enjoy reliable leak-proof cleanup anywhere.",
+    "features": [
+      "Includes portable waste bag dispenser + multicolor bag rolls",
+      "Hands-free clip attaches easily to leash or belt",
+      "Thick, tear-resistant bags suitable for small and large dogs"
+    ],
+    "specifications": {
+      "Type": "Pet Waste Bag Kit",
+      "Color": "Multicolor",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTK764HZ",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 45,
+    "name": "Multicolor Paw-Print Dog Poop Bag Refill Rolls (Pack of 10)",
+    "slug": "aavre-multicolor-paw-print-dog-poop-bag-refill-pack-of-10",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61NKpqemibL._SL1000_.jpg"
+    ],
+    "shortDescription": "Mega Pack of 10 multicolor paw-print leak-proof pet waste cleanup refill rolls.",
+    "description": "Our highest-value 10-roll refill bundle for active pet owners. Designed to fit effortlessly into universal leash dispensers while delivering reliable leak protection during daily walks.",
+    "features": [
+      "Mega value Pack of 10 multicolor refill rolls",
+      "Durable leak-proof material with cute paw-print design",
+      "Perforated for smooth one-at-a-time tearing"
+    ],
+    "specifications": {
+      "Type": "Dog Waste Refill Value Pack",
+      "Quantity": "10 Rolls",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTK6YBLB",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 46,
+    "name": "Natural Peppermint Rodent Repellent Tablets (20 Pack) with Mesh Pouch",
+    "slug": "aavre-natural-peppermint-rodent-repellent-20-pack",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Tools, Pest Control & Toys",
+    "price": 499,
+    "originalPrice": 999,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/717By-lavOL._SL1000_.jpg"
+    ],
+    "shortDescription": "Non-toxic plant-based peppermint oil rat & mouse deterrent balls with breathable pouches for car, home & garage.",
+    "description": "Protect car wiring, kitchen cabinets, store rooms, and garages safely without harsh poisons or traps. Infused with concentrated peppermint essential oil, these slow-release tablets emit a crisp mint aroma intolerable to rats and mice while remaining pleasant and humane.",
+    "features": [
+      "100% plant-based peppermint formula — non-toxic & no-kill deterrent",
+      "Includes breathable mesh drawstring pouches for easy hanging/placement",
+      "Protects car engine bays, bike wiring, pantries & storage closets",
+      "Long-lasting aroma barrier for up to 30–60 days per pouch",
+      "Value Pack of 20 peppermint repellent tablets"
+    ],
+    "specifications": {
+      "Type": "Natural Rodent Repellent Tablets",
+      "Quantity": "20 Tablets + Mesh Pouches",
+      "Ingredient": "Natural Peppermint Essential Oil",
+      "Country of Origin": "India",
+      "Ideal For": "Car Engine, Kitchen, Garage, Garden"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQDXBB9",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 47,
+    "name": "Rat Repellent for Car & Home (10 Tablets) Peppermint Oil Deterrent",
+    "slug": "aavre-rat-repellent-car-home-10-tablets-peppermint",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Tools, Pest Control & Toys",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/810aTcRJiKL._SL1000_.jpg"
+    ],
+    "shortDescription": "No-kill peppermint oil rat repellent (10 tablets) protecting car wires, bike engines & indoor spaces.",
+    "description": "Prevent expensive rat damage to vehicle wiring harnesses and home storage. Simply drop these peppermint oil tablets inside engine bays, under sinks, or in garages to drive rodents away humanely.",
+    "features": [
+      "Pack of 10 concentrated peppermint oil repellent tablets",
+      "No-kill humane formula keeps rats away from car & bike wires",
+      "Safe around indoor closets, cupboards & garages"
+    ],
+    "specifications": {
+      "Type": "Car & Home Rat Repellent",
+      "Quantity": "10 Tablets",
+      "Active": "Peppermint Essential Oil",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQJV5N1",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 48,
+    "name": "Leaf-Shaped Mini Stainless Steel Pocket Knife with Wooden Handle & Sheath (Brown)",
+    "slug": "aavre-leaf-shaped-mini-pocket-knife-wooden-handle-brown",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Tools, Pest Control & Toys",
+    "price": 119,
+    "originalPrice": 399,
+    "discount": 70,
+    "images": [
+      "https://m.media-amazon.com/images/I/61ggu1spmHL._SL1000_.jpg"
+    ],
+    "shortDescription": "Portable keychain leaf utility cutter with stainless steel blade, wooden handle & protective sheath.",
+    "description": "Crafted like a sleek miniature leaf, this portable stainless steel utility knife clips cleanly onto keys or backpacks. Ideal for cleanly slicing fruits, opening Amazon parcels, cutting tape, and camping prep, safely tucked inside a matching magnetic/snug wooden sheath.",
+    "features": [
+      "Sharp corrosion-resistant stainless steel leaf blade",
+      "Contoured wood-grain grip with matching protective wooden sheath",
+      "Keychain lanyard hole for convenient everyday carry (EDC)",
+      "Perfect for parcel opening, fruit peeling, crafts & camping"
+    ],
+    "specifications": {
+      "Type": "Mini Keychain Utility Cutter",
+      "Color": "Brown Wood Finish",
+      "Material": "Stainless Steel Blade + Wooden Sheath",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQ8QSBP",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 49,
+    "name": "Leaf-Shaped Mini Stainless Steel Pocket Utility Knife Keychain Cutter",
+    "slug": "aavre-leaf-shaped-mini-pocket-utility-knife-keychain",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Tools, Pest Control & Toys",
+    "price": 199,
+    "originalPrice": 399,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61Mla2ylybL._SL1000_.jpg"
+    ],
+    "shortDescription": "Compact wood-handled miniature pocket utility knife with protective sheath for fruits, parcels & travel.",
+    "description": "A stylish, functional miniature utility knife built for effortless everyday tasks. Slip it into your pocket or attach to your keychain for quick parcel unboxing, outdoor fruit prep, or hobby cutting.",
+    "features": [
+      "Compact pocket-friendly leaf silhouette",
+      "Protective wooden sheath covers blade securely when stored",
+      "Rust-resistant stainless steel cutting edge"
+    ],
+    "specifications": {
+      "Type": "Keychain Pocket Knife",
+      "Material": "Stainless Steel + Wood Handle",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQ2X4NV",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 50,
+    "name": "Inline Lever Wire Connectors, Dual-Circuit Terminal Block Jointer (50 Pcs | 2 In 2 Out)",
+    "slug": "aavre-inline-lever-wire-connectors-50-pcs-2-in-2-out",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Tools, Pest Control & Toys",
+    "price": 299,
+    "originalPrice": 499,
+    "discount": 40,
+    "images": [
+      "https://m.media-amazon.com/images/I/41lW41Lme0L._SL1000_.jpg"
+    ],
+    "shortDescription": "50-piece color-coded reusable push-in lever wire clamp connectors for 28–12 AWG electrical wiring.",
+    "description": "Join electrical wires safely in seconds without twisting tape or soldering. These dual-circuit 2-in-2-out lever terminal blocks feature flame-retardant nylon PA66/PC insulation, color-coded quick latches, and built-in voltage test holes.",
+    "features": [
+      "Pack of 50 dual-circuit 2-In 2-Out inline lever wire jointers",
+      "Supports 28–12 AWG solid, stranded & flexible copper wires",
+      "Rated up to 32A / 250V with flame-retardant PA66/PC housing",
+      "Reusable quick-flip lever design saves 70% wiring time",
+      "Built-in top test slots for easy multimeter voltage checks"
+    ],
+    "specifications": {
+      "Type": "Inline Lever Wire Connectors",
+      "Quantity": "50 Pieces (2 In 2 Out)",
+      "Wire Gauge": "28–12 AWG",
+      "Rating": "32A / 250V",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTPG5QMQ",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
+  },
+  {
+    "id": 51,
+    "name": "48-Piece Die-Cast Alloy Pull-Back Toy Car Set with Container Storage Box & Play Mat",
+    "slug": "aavre-48-piece-die-cast-alloy-pull-back-toy-car-set",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Tools, Pest Control & Toys",
+    "price": 999,
+    "originalPrice": 1999,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/81+YvzX-9oL._SL1000_.jpg"
+    ],
+    "shortDescription": "Mega 48-piece metal alloy pull-back racing & utility toy vehicles inside a container carry case + city play mat.",
+    "description": "The ultimate gift box for young car enthusiasts! Includes 48 detailed die-cast metal & alloy pull-back mini vehicles neatly packed inside a double-sided shipping-container carry case—plus a colorful fold-out parking play mat for hours of imaginative play.",
+    "features": [
+      "Complete 48-piece collection of die-cast alloy pull-back cars & trucks",
+      "Includes shipping-container carry case for effortless cleanup & travel",
+      "Comes with large city parking play mat for interactive racing fun",
+      "Smooth pull-back-and-go gear mechanism (no batteries required)",
+      "Ideal birthday & festival gift for boys and girls"
+    ],
+    "specifications": {
+      "Type": "Die-Cast Toy Car Set",
+      "Quantity": "48 Alloy Vehicles + Carry Box + Play Mat",
+      "Material": "Die-Cast Metal Alloy & ABS",
+      "Country of Origin": "India",
+      "Ideal For": "Kids Gifting & Playtime"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQHZFTR",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true
   }
 ]

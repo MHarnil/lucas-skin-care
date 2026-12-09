@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, MapPin, Phone } from 'lucide-react';
-import { BRAND_NAME, BRAND_TAGLINE } from '../utils/helpers';
+import { BRAND_NAME, BRAND_TAGLINE, OFFICIAL_STORES } from '../utils/helpers';
 import categoriesData from '../data/categories.json';
 
 const CURRENT_YEAR = new Date().getFullYear();
@@ -66,9 +66,9 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-[#D6C9CD] leading-relaxed">
-              Your curated destination for premium cosmetics, clinical skincare, restorative
-              haircare, and timeless fragrances. Discover handpicked beauty essentials and shop
-              directly with confidence on Amazon and Flipkart.
+              Your official brand catalog for Lucas Skin Care & AAVRE (THE MOUNTAIN) on Amazon
+              India—featuring Korean skincare, Kasturi attars, hair care, home & kitchen organizers,
+              and pet essentials with direct verified Amazon checkout.
             </p>
             {/* Social Media Icons */}
             <div className="flex items-center gap-3 pt-2">
@@ -156,18 +156,30 @@ export default function Footer() {
                 </a>
               </li>
             </ul>
-            <div className="mt-5 p-4 rounded-2xl bg-[#131921] border border-[#232F3E] space-y-2">
+            <div className="mt-5 p-4 rounded-2xl bg-[#131921] border border-[#232F3E] space-y-2.5">
               <div className="flex items-center gap-2">
                 <span className="w-5 h-5 rounded bg-[#232F3E] text-[#FF9900] flex items-center justify-center text-xs font-bold leading-none">
                   a
                 </span>
                 <p className="text-xs text-[#FF9900] font-bold">
-                  Official Amazon Verified Store
+                  Official Amazon Verified Stores
                 </p>
               </div>
-              <p className="text-[11px] text-[#A6B2BA] leading-relaxed">
-                Merchant: <strong>LUCAS SKIN CARE</strong> (ID: A3KB9SSR8RLK50). 100% Genuine Products with Amazon A-to-z Guarantee & Fast Prime Delivery.
-              </p>
+              <div className="space-y-1.5 text-[11px] text-[#A6B2BA] leading-relaxed">
+                {OFFICIAL_STORES.map((store) => (
+                  <p key={store.id}>
+                    <a
+                      href={store.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-white hover:text-[#FF9900] font-semibold underline decoration-white/25"
+                    >
+                      {store.sellerName} ({store.brand})
+                    </a>{' '}
+                    • ID: {store.id}
+                  </p>
+                ))}
+              </div>
               <div className="flex flex-wrap gap-1.5 pt-1 text-[10px] text-white">
                 <span className="px-2 py-0.5 rounded bg-white/10">Amazon Pay</span>
                 <span className="px-2 py-0.5 rounded bg-white/10">Cash on Delivery</span>

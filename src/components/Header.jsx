@@ -8,10 +8,10 @@ const NAV_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'Shop All', to: '/shop' },
   { label: 'Skincare', to: '/category/skincare' },
-  { label: 'Fragrance & Attar', to: '/category/fragrance-attar' },
-  { label: 'Pain Relief', to: '/category/pain-relief-wellness' },
-  { label: 'Foot Care', to: '/category/foot-care' },
-  { label: 'Makeup', to: '/category/makeup' },
+  { label: 'Fragrance', to: '/category/fragrance-attar' },
+  { label: 'Hair Care', to: '/category/hair-scalp-care' },
+  { label: 'Home & Kitchen', to: '/category/home-kitchen' },
+  { label: 'Pet & Baby', to: '/category/pet-baby-care' },
   { label: 'About Us', to: '/about' },
   { label: 'Contact Us', to: '/contact' },
 ];
@@ -59,11 +59,11 @@ export default function Header() {
               a
             </span>
             <ShieldCheck className="w-3.5 h-3.5 text-[#FF9900]" />
-            <span>Official Amazon Verified Brand Store</span>
+            <span>Official Amazon Verified Brand Stores</span>
           </span>
           <span className="text-[#8F8489] hidden sm:inline">•</span>
           <span className="text-[#F3E5E0]">
-            100% Genuine {BRAND_NAME} {BRAND_TAGLINE} Products • Fulfilled by Amazon India with A-to-z Guarantee & Cash on Delivery (COD)
+            100% Genuine Lucas Skin Care & AAVRE Products • Fulfilled by Amazon India with A-to-z Guarantee & Cash on Delivery (COD)
           </span>
         </div>
       </div>
@@ -199,12 +199,21 @@ export default function Header() {
                 <p className="px-4 text-[11px] font-bold uppercase tracking-widest text-[#8F8489] mb-2">
                   More Collections
                 </p>
-                <NavLink
-                  to="/category/nail-care-beauty-tools"
-                  className="block px-4 py-2.5 rounded-xl text-sm text-[#665E62] hover:bg-[#FFF9F7] hover:text-[#B76E79]"
-                >
-                  Nail Care & Beauty Tools
-                </NavLink>
+                {[
+                  { label: 'Pain Relief & Wellness', to: '/category/pain-relief-wellness' },
+                  { label: 'Foot Care', to: '/category/foot-care' },
+                  { label: 'Makeup', to: '/category/makeup' },
+                  { label: 'Nail Care & Beauty Tools', to: '/category/nail-care-beauty-tools' },
+                  { label: 'Tools, Pest Control & Toys', to: '/category/tools-pest-toys' },
+                ].map((item) => (
+                  <NavLink
+                    key={item.to}
+                    to={item.to}
+                    className="block px-4 py-2.5 rounded-xl text-sm text-[#665E62] hover:bg-[#FFF9F7] hover:text-[#B76E79]"
+                  >
+                    {item.label}
+                  </NavLink>
+                ))}
               </div>
             </nav>
 
@@ -240,7 +249,7 @@ export default function Header() {
           <div className="relative z-10 w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-[#F3E5E0] p-5 sm:p-6">
             <div className="flex items-center justify-between mb-4">
               <h2 className="font-serif text-lg sm:text-xl font-semibold text-[#292526]">
-                Search Beauty Catalog
+                Search Official Catalog
               </h2>
               <button
                 type="button"

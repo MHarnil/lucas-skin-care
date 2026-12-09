@@ -5,32 +5,40 @@ import productsData from '../data/products.json';
 import ProductGrid from '../components/ProductGrid';
 import SearchBar from '../components/SearchBar';
 import FilterSidebar from '../components/FilterSidebar';
-import { searchProducts, getDiscountPercentage, PRICE_RANGES } from '../utils/helpers';
+import { searchProducts, getDiscountPercentage, PRICE_RANGES, OFFICIAL_STORES } from '../utils/helpers';
 import { useSEO } from '../hooks/useSEO';
 
 export default function Shop() {
+  const [searchParams] = useSearchParams();
+  const brandParam = searchParams.get('brand') || '';
+
+  return <ShopContent key={brandParam} initialBrand={brandParam} />;
+}
+
+function ShopContent({ initialBrand }) {
   const [searchParams, setSearchParams] = useSearchParams();
   const searchQuery = searchParams.get('q') || '';
 
   const [selectedCategories, setSelectedCategories] = useState([]);
-  const [selectedBrands, setSelectedBrands] = useState([]);
+  const [selectedBrands, setSelectedBrands] = useState(
+    initialBrand ? [initialBrand] : []
+  );
   const [selectedPriceRange, setSelectedPriceRange] = useState('all');
   const [selectedMarketplace, setSelectedMarketplace] = useState('all');
   const [sortBy, setSortBy] = useState('featured');
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
 
   useSEO({
-    title: 'Shop All Beauty & Cosmetics',
+    title: 'Shop All Products',
     description:
-      'Browse our full catalog of luxury skincare, makeup, haircare, fragrances, and beauty tools. Filter by category, brand, and price, and shop directly on Amazon or Flipkart.',
+      'Browse our complete official Amazon catalog featuring Lucas Skin Care & AAVRE (THE MOUNTAIN) — skincare, Kasturi attars, hair care, home & kitchen organizers, pet supplies, and tools.',
   });
 
   const handleSearchChange = (value) => {
-    if (value) {
-      setSearchParams({ q: value }, { replace: true });
-    } else {
-      setSearchParams({}, { replace: true });
-    }
+    const next = {};
+    if (value) next.q = value;
+    if (selectedBrands.length === 1) next.brand = selectedBrands[0];
+    setSearchParams(next, { replace: true });
   };
 
   // Compute filter options with live counts
@@ -143,20 +151,68 @@ export default function Shop() {
     (selectedPriceRange !== 'all' ? 1 : 0) +
     (selectedMarketplace !== 'all' ? 1 : 0);
 
+  const handleSelectStoreTab = (brandName) => {
+    if (!brandName) {
+      setSelectedBrands([]);
+      const next = {};
+      if (searchQuery) next.q = searchQuery;
+      setSearchParams(next, { replace: true });
+    } else {
+      setSelectedBrands([brandName]);
+      const next = { brand: brandName };
+      if (searchQuery) next.q = searchQuery;
+      setSearchParams(next, { replace: true });
+    }
+  };
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       {/* Page Header */}
-      <div className="rounded-3xl bg-gradient-to-r from-[#FDF1F4] via-[#FFF9F7] to-[#FCEBF0] border border-[#F3E5E0] p-6 sm:p-10 mb-8">
+      <div className="rounded-3xl bg-gradient-to-r from-[#FDF1F4] via-[#FFF9F7] to-[#FCEBF0] border border-[#F3E5E0] p-6 sm:p-10 mb-6">
         <span className="text-xs font-bold uppercase tracking-[0.22em] text-[#B76E79]">
-          Complete Catalog
+          Complete Dual-Store Catalog
         </span>
         <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#292526] mt-1.5">
-          Shop All Beauty Products
+          Shop All Official Products
         </h1>
         <p className="text-sm sm:text-base text-[#665E62] mt-2 max-w-2xl">
-          Discover our full curated range of cosmetics, skincare, haircare, and personal care
-          essentials—each linked directly to Amazon & Flipkart.
+          Discover verified products from both <strong>LUCAS SKIN CARE</strong> and{' '}
+          <strong>AAVRE (THE MOUNTAIN)</strong>—each linked directly to Amazon India.
         </p>
+
+        {/* Quick Official Store Filter Tabs */}
+        <div className="mt-5 flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={() => handleSelectStoreTab('')}
+            className={`px-4 py-2 rounded-full text-xs font-bold transition-colors cursor-pointer ${
+              selectedBrands.length === 0
+                ? 'bg-[#292526] text-white'
+                : 'bg-white text-[#292526] border border-[#E8A5B5] hover:bg-[#FDF1F4]'
+            }`}
+          >
+            All Official Stores ({productsData.length})
+          </button>
+          {OFFICIAL_STORES.map((store) => {
+            const count = productsData.filter((p) => p.brand === store.brand).length;
+            const isSelected =
+              selectedBrands.length === 1 && selectedBrands[0] === store.brand;
+            return (
+              <button
+                key={store.id}
+                type="button"
+                onClick={() => handleSelectStoreTab(store.brand)}
+                className={`px-4 py-2 rounded-full text-xs font-bold transition-colors cursor-pointer ${
+                  isSelected
+                    ? 'bg-[#B76E79] text-white'
+                    : 'bg-white text-[#292526] border border-[#E8A5B5] hover:bg-[#FDF1F4]'
+                }`}
+              >
+                {store.sellerName} • {store.brand} ({count})
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       {/* Top Controls: Search, Mobile Filter Trigger, Sort */}

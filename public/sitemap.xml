@@ -1,43 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://your-domain.vercel.app/</loc>
+    <loc>https://lucas-skin-care.vercel.app/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://your-domain.vercel.app/shop</loc>
+    <loc>https://lucas-skin-care.vercel.app/shop</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://your-domain.vercel.app/category/makeup</loc>
+    <loc>https://lucas-skin-care.vercel.app/category/skincare</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://your-domain.vercel.app/category/skincare</loc>
+    <loc>https://lucas-skin-care.vercel.app/category/fragrance-attar</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://your-domain.vercel.app/category/haircare</loc>
+    <loc>https://lucas-skin-care.vercel.app/category/pain-relief-wellness</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://your-domain.vercel.app/category/personal-care</loc>
+    <loc>https://lucas-skin-care.vercel.app/category/foot-care</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://your-domain.vercel.app/category/fragrance</loc>
+    <loc>https://lucas-skin-care.vercel.app/category/makeup</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://your-domain.vercel.app/category/beauty-essentials</loc>
+    <loc>https://lucas-skin-care.vercel.app/category/nail-care-beauty-tools</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://your-domain.vercel.app/about</loc>
+    <loc>https://lucas-skin-care.vercel.app/category/hair-scalp-care</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lucas-skin-care.vercel.app/category/home-kitchen</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lucas-skin-care.vercel.app/category/pet-baby-care</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lucas-skin-care.vercel.app/category/tools-pest-toys</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lucas-skin-care.vercel.app/about</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://your-domain.vercel.app/contact</loc>
+    <loc>https://lucas-skin-care.vercel.app/contact</loc>
     <priority>0.6</priority>
   </url>
 </urlset>

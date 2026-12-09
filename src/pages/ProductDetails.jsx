@@ -275,7 +275,7 @@ function ProductDetailsView({ slug }) {
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FDF1F4] text-[#292526]">
                 <Star className="w-4 h-4 fill-[#B76E79] text-[#B76E79]" />
                 <span className="font-bold">{product.rating}</span>
-                {product.reviewsCount && (
+                {Boolean(product.reviewsCount) && (
                   <span className="text-xs text-[#665E62]">
                     ({product.reviewsCount} reviews)
                   </span>
@@ -352,11 +352,14 @@ function ProductDetailsView({ slug }) {
                     <span className="w-4 h-4 rounded bg-[#232F3E] text-[#FF9900] flex items-center justify-center text-[10px] font-black">
                       a
                     </span>
-                    <span>Amazon Verified Storefront Item</span>
+                    <span>
+                      Verified Store: {product.storeName || 'LUCAS SKIN CARE'} (ID:{' '}
+                      {product.merchantId || 'A3KB9SSR8RLK50'})
+                    </span>
                   </div>
                   <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
                     <CheckCircle2 className="w-3 h-3 text-emerald-600" />
-                    100% Genuine Lucas Stock
+                    100% Genuine {product.brand} Stock
                   </span>
                 </div>
 
