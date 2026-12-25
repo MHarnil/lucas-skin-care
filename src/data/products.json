@@ -33,8 +33,8 @@
     "flipkartUrl": "",
     "featured": true,
     "inStock": true,
-    "rating": 4.8,
-    "reviewsCount": 22,
+    "rating": 3.2,
+    "reviewsCount": 34,
     "isBestSeller": true,
     "isNew": false,
     "storeName": "LUCAS SKIN CARE",
@@ -74,8 +74,8 @@
     "flipkartUrl": "",
     "featured": true,
     "inStock": true,
-    "rating": 4.9,
-    "reviewsCount": 18,
+    "rating": 5,
+    "reviewsCount": 2,
     "isBestSeller": true,
     "isNew": true,
     "storeName": "LUCAS SKIN CARE",
@@ -410,46 +410,6 @@
   },
   {
     "id": 11,
-    "name": "Anti Paronychia Relief Oil for Nail Treatment & Pain Relief (10ml)",
-    "slug": "anti-paronychia-nail-relief-oil-10ml",
-    "brand": "Lucas SKIN CARE",
-    "category": "Nail Care & Beauty Tools",
-    "price": 94,
-    "originalPrice": 699,
-    "discount": 86,
-    "images": [
-      "https://m.media-amazon.com/images/I/61ZkTVVJYJL._SL1000_.jpg",
-      "https://m.media-amazon.com/images/I/61OHEqGFLdL._SL1000_.jpg"
-    ],
-    "shortDescription": "Herbal anti-bacterial liquid drops soothing ingrown toenails, paronychia pain, and cuticle redness.",
-    "description": "Formulated with targeted herbal extracts, this fast-acting liquid drops treatment penetrates deeply beneath the nail bed to soothe throbbing pain, reduce redness, and sanitize infected ingrown nails and paronychia conditions. Comes with a precision applicator.",
-    "features": [
-      "Rapidly relieves pain and inflammation from ingrown toenails",
-      "Herbal sanitizing formula combats fungal and bacterial buildup",
-      "Softens embedded nails for easier clipping and healing",
-      "Convenient precision dropper for targeted application",
-      "Gentle, non-staining, and suitable for fingernails and toenails"
-    ],
-    "specifications": {
-      "Type": "Nail Treatment & Sanitizing Oil",
-      "Quantity": "10ml Drops with Applicator",
-      "Target Issues": "Paronychia, Ingrown Nails, Cuticle Swelling",
-      "Country of Origin": "India",
-      "Ideal For": "Men & Women"
-    },
-    "amazonUrl": "https://www.amazon.in/Lucas-SKIN-CARE-Paronychia-Sanitizing/dp/B0GMWVR3SH",
-    "flipkartUrl": "",
-    "featured": true,
-    "inStock": true,
-    "rating": 4.8,
-    "reviewsCount": 31,
-    "isBestSeller": true,
-    "isNew": false,
-    "storeName": "LUCAS SKIN CARE",
-    "merchantId": "A3KB9SSR8RLK50"
-  },
-  {
-    "id": 12,
     "name": "Nail & Cuticle Care Oil - Nourishing Fingernail & Toenail Treatment (30ml)",
     "slug": "nail-and-cuticle-care-oil-30ml",
     "brand": "Lucas SKIN CARE",
@@ -489,7 +449,7 @@
     "merchantId": "A3KB9SSR8RLK50"
   },
   {
-    "id": 13,
+    "id": 12,
     "name": "2-in-1 Eyebrow Trimmer & Facial Hair Removal Epilator for Women (USB Rechargeable)",
     "slug": "2-in-1-eyebrow-trimmer-facial-hair-remover-women",
     "brand": "Lucas SKIN CARE",
@@ -530,7 +490,7 @@
     "merchantId": "A3KB9SSR8RLK50"
   },
   {
-    "id": 14,
+    "id": 13,
     "name": "KASTURI Supari Fragrance Air Freshener (Pack of 3)",
     "slug": "kasturi-supari-fragrance-air-freshener-pack-of-3",
     "brand": "Lucas SKIN CARE",
@@ -571,14 +531,14 @@
     "merchantId": "A3KB9SSR8RLK50"
   },
   {
-    "id": 15,
+    "id": 14,
     "name": "Kasturi Attar Paste COMBO PACK (Pack of 4)",
     "slug": "kasturi-attar-paste-combo-pack-of-4",
     "brand": "Lucas SKIN CARE",
     "category": "Fragrance & Attar",
     "price": 299,
-    "originalPrice": 899,
-    "discount": 67,
+    "originalPrice": 599,
+    "discount": 50,
     "images": [
       "https://m.media-amazon.com/images/I/61eTa7bRtfL._SL1000_.jpg",
       "https://m.media-amazon.com/images/I/617xYJKrDWL._SL1000_.jpg"
@@ -612,7 +572,7 @@
     "merchantId": "A3KB9SSR8RLK50"
   },
   {
-    "id": 16,
+    "id": 15,
     "name": "Japanese Formula Soothing Massage Gel (300g Value Pack of 3)",
     "slug": "japanese-soothing-massage-gel-pack-of-3",
     "brand": "Lucas SKIN CARE",
@@ -652,7 +612,7 @@
     "merchantId": "A3KB9SSR8RLK50"
   },
   {
-    "id": 17,
+    "id": 16,
     "name": "Exfoliating Foot Peel Mask with Goat Milk Essence",
     "slug": "goat-milk-essence-exfoliating-foot-peel-mask",
     "brand": "Lucas SKIN CARE",
@@ -692,7 +652,7 @@
     "merchantId": "A3KB9SSR8RLK50"
   },
   {
-    "id": 18,
+    "id": 17,
     "name": "3-Pack Korean Whitening Soap with Kojic Acid & Vitamin C",
     "slug": "3-pack-korean-whitening-soap-kojic-acid",
     "brand": "Lucas SKIN CARE",
@@ -732,16 +692,16 @@
     "merchantId": "A3KB9SSR8RLK50"
   },
   {
-    "id": 19,
+    "id": 18,
     "name": "Crystal Liquid Guide Comb, Refillable Hair Oil & Scalp Serum Applicator Brush (Transparent)",
     "slug": "aavre-crystal-liquid-guide-comb-hair-oil-applicator-transparent",
     "brand": "AAVRE",
     "storeName": "THE MOUNTAIN",
     "merchantId": "A3DOYE5OE2CDBT",
     "category": "Hair & Scalp Care",
-    "price": 329,
+    "price": 229,
     "originalPrice": 699,
-    "discount": 53,
+    "discount": 67,
     "images": [
       "https://m.media-amazon.com/images/I/61Z5+zykdlL._SL1000_.jpg"
     ],
@@ -772,16 +732,16 @@
     "isNew": true
   },
   {
-    "id": 20,
+    "id": 19,
     "name": "Crystal Liquid Guide Comb, Hair Oil & Serum Scalp Applicator Brush (White)",
     "slug": "aavre-crystal-liquid-guide-comb-hair-oil-applicator-white",
     "brand": "AAVRE",
     "storeName": "THE MOUNTAIN",
     "merchantId": "A3DOYE5OE2CDBT",
     "category": "Hair & Scalp Care",
-    "price": 299,
+    "price": 229,
     "originalPrice": 1400,
-    "discount": 79,
+    "discount": 84,
     "images": [
       "https://m.media-amazon.com/images/I/61XHtg4g3lL._SL1000_.jpg"
     ],
@@ -811,46 +771,7 @@
     "isNew": true
   },
   {
-    "id": 21,
-    "name": "Refillable Hair Oil Applicator Comb with 7 Metal Roller Ball Tips (Clear & Gold)",
-    "slug": "aavre-refillable-hair-oil-applicator-comb-clear-gold",
-    "brand": "AAVRE",
-    "storeName": "THE MOUNTAIN",
-    "merchantId": "A3DOYE5OE2CDBT",
-    "category": "Hair & Scalp Care",
-    "price": 299,
-    "originalPrice": 599,
-    "discount": 50,
-    "images": [
-      "https://m.media-amazon.com/images/I/51YXag3L5WL._SL1000_.jpg"
-    ],
-    "shortDescription": "Clear & gold luxury scalp serum dispenser brush with 7 metal roller balls and protective cap.",
-    "description": "Designed in an elegant clear and gold accent finish, this AAVRE scalp serum applicator ensures zero dripping and pinpoint root nourishment. Simply fill the transparent chamber using the dropper, press lightly, and glide across your scalp.",
-    "features": [
-      "7 gold-accented metal roller balls for smooth scalp gliding",
-      "Ergonomic grip with transparent fluid gauge",
-      "Includes dropper and hygienic dust-proof cap",
-      "Keeps hands clean and prevents greasy pillows",
-      "Ideal for onion oil, rosemary water, and hair growth serums"
-    ],
-    "specifications": {
-      "Type": "Scalp Serum Dispenser Brush",
-      "Color": "Clear & Gold",
-      "Features": "7 Metal Roller Balls, Dropper Included",
-      "Country of Origin": "India",
-      "Ideal For": "Unisex Hair Care"
-    },
-    "amazonUrl": "https://www.amazon.in/dp/B0HTQGFTT4",
-    "flipkartUrl": "",
-    "featured": false,
-    "inStock": true,
-    "rating": null,
-    "reviewsCount": 0,
-    "isBestSeller": false,
-    "isNew": true
-  },
-  {
-    "id": 22,
+    "id": 20,
     "name": "Clip-On Refrigerator Side Door Storage Organizer Bins – Hanging Fridge Holder (White)",
     "slug": "aavre-clip-on-refrigerator-side-door-organizer-bins-white",
     "brand": "AAVRE",
@@ -890,7 +811,7 @@
     "isNew": true
   },
   {
-    "id": 23,
+    "id": 21,
     "name": "Expandable Clip-On Refrigerator Door Storage Organizer & Shelf Divider (Pack of 4, White)",
     "slug": "aavre-expandable-clip-on-fridge-door-divider-pack-of-4",
     "brand": "AAVRE",
@@ -929,7 +850,7 @@
     "isNew": true
   },
   {
-    "id": 24,
+    "id": 22,
     "name": "3-Compartment White Ribbed Kitchen Utensil Holder with Base Tray (Grey)",
     "slug": "aavre-3-compartment-ribbed-utensil-holder-grey",
     "brand": "AAVRE",
@@ -967,44 +888,7 @@
     "isNew": true
   },
   {
-    "id": 25,
-    "name": "3-Compartment White Ribbed Kitchen Utensil Holder with Base Tray (Brown)",
-    "slug": "aavre-3-compartment-ribbed-utensil-holder-brown",
-    "brand": "AAVRE",
-    "storeName": "THE MOUNTAIN",
-    "merchantId": "A3DOYE5OE2CDBT",
-    "category": "Home & Kitchen",
-    "price": 299,
-    "originalPrice": 599,
-    "discount": 50,
-    "images": [
-      "https://m.media-amazon.com/images/I/617Jio8TPGL._SL1000_.jpg"
-    ],
-    "shortDescription": "Fluted 3-slot kitchen cutlery & tool organizer caddy with warm brown draining base tray.",
-    "description": "Combine everyday functionality with warm modern aesthetics. Featuring three deep ribbed holders mounted on a sturdy detachable brown drain base, this cutlery stand keeps spoons, spatulas, chopsticks, and whisks upright, dry, and neatly accessible.",
-    "features": [
-      "3 dedicated slots keep spoons, forks, and knives neatly separated",
-      "Warm brown drip base prevents water puddles on slabs",
-      "Lightweight yet stable anti-tip footprint",
-      "Detachable design for quick, thorough cleaning"
-    ],
-    "specifications": {
-      "Type": "Kitchen Utensil Caddy",
-      "Compartments": "3 Slots",
-      "Color": "White & Brown Tray",
-      "Country of Origin": "India"
-    },
-    "amazonUrl": "https://www.amazon.in/dp/B0HTK4SNWZ",
-    "flipkartUrl": "",
-    "featured": false,
-    "inStock": true,
-    "rating": null,
-    "reviewsCount": 0,
-    "isBestSeller": false,
-    "isNew": true
-  },
-  {
-    "id": 26,
+    "id": 23,
     "name": "3-Compartment White Ribbed Cutlery Holder Stand with Self-Draining Base Tray",
     "slug": "aavre-3-compartment-white-ribbed-cutlery-holder-stand",
     "brand": "AAVRE",
@@ -1041,7 +925,7 @@
     "isNew": true
   },
   {
-    "id": 27,
+    "id": 24,
     "name": "3-Compartment Detachable Plastic Cutlery Holder Stand with Drain Tray",
     "slug": "aavre-3-compartment-detachable-cutlery-holder-stand",
     "brand": "AAVRE",
@@ -1077,83 +961,7 @@
     "isNew": true
   },
   {
-    "id": 28,
-    "name": "3-Compartment Plastic Cutlery Holder Stand with Draining Tray Base (Yellow)",
-    "slug": "aavre-3-compartment-cutlery-holder-stand-yellow",
-    "brand": "AAVRE",
-    "storeName": "THE MOUNTAIN",
-    "merchantId": "A3DOYE5OE2CDBT",
-    "category": "Home & Kitchen",
-    "price": 399,
-    "originalPrice": 799,
-    "discount": 50,
-    "images": [
-      "https://m.media-amazon.com/images/I/519bZwU-l6L._SL1000_.jpg"
-    ],
-    "shortDescription": "Bright yellow & white 3-compartment cutlery organizer caddy with draining tray base.",
-    "description": "Add a cheerful pop of color to your kitchen or dining table. This 3-compartment detachable cutlery caddy holds flatware upright on a ventilated yellow draining base tray for clean, organized storage.",
-    "features": [
-      "Vibrant yellow & white two-tone modern kitchen design",
-      "3 separate holders for spoons, forks, and knives",
-      "Removable draining base tray prevents moisture buildup",
-      "Sturdy and easy to rinse clean"
-    ],
-    "specifications": {
-      "Type": "Cutlery Organizer Caddy",
-      "Color": "White & Yellow",
-      "Compartments": "3 Slots",
-      "Country of Origin": "India"
-    },
-    "amazonUrl": "https://www.amazon.in/dp/B0HTP8JQCH",
-    "flipkartUrl": "",
-    "featured": false,
-    "inStock": true,
-    "rating": null,
-    "reviewsCount": 0,
-    "isBestSeller": false,
-    "isNew": true
-  },
-  {
-    "id": 29,
-    "name": "Glass Overnight Oats Jar with Airtight Lid & Spoon – 350ml Mason Jar (Grey)",
-    "slug": "aavre-glass-overnight-oats-jar-airtight-lid-spoon-350ml-grey",
-    "brand": "AAVRE",
-    "storeName": "THE MOUNTAIN",
-    "merchantId": "A3DOYE5OE2CDBT",
-    "category": "Home & Kitchen",
-    "price": 299,
-    "originalPrice": 599,
-    "discount": 50,
-    "images": [
-      "https://m.media-amazon.com/images/I/619lq-r+0dL._SL1000_.jpg"
-    ],
-    "shortDescription": "350ml leakproof wide-mouth glass mason jar with airtight lid & stainless spoon (Grey).",
-    "description": "Enjoy fresh overnight oats, chia pudding, yogurt parfaits, or salad jars on the go. Made with thick food-grade clear glass, this 350ml jar includes a leak-proof silicone-gasket screw lid and a convenient side spoon holder with stainless steel spoon.",
-    "features": [
-      "350ml food-grade clear glass mason jar with wide mouth",
-      "100% leak-proof airtight lid keeps breakfasts fresh overnight",
-      "Includes reusable stainless steel spoon & silicone side holder",
-      "Ideal for office lunches, gym meal prep, oats & chia pudding",
-      "Dishwasher-safe glass jar and easy to clean"
-    ],
-    "specifications": {
-      "Type": "Overnight Oats & Meal Prep Jar",
-      "Capacity": "350ml",
-      "Color": "Grey Lid",
-      "Material": "Food-Grade Glass + Stainless Steel Spoon",
-      "Country of Origin": "India"
-    },
-    "amazonUrl": "https://www.amazon.in/dp/B0HTHYVSGL",
-    "flipkartUrl": "",
-    "featured": true,
-    "inStock": true,
-    "rating": null,
-    "reviewsCount": 0,
-    "isBestSeller": false,
-    "isNew": true
-  },
-  {
-    "id": 30,
+    "id": 25,
     "name": "Glass Overnight Oats Jar with Airtight Lid & Spoon (350ml) Meal Prep Container",
     "slug": "aavre-glass-overnight-oats-jar-spoon-350ml-meal-prep",
     "brand": "AAVRE",
@@ -1190,7 +998,7 @@
     "isNew": true
   },
   {
-    "id": 31,
+    "id": 26,
     "name": "3-Layer Egg Storage Container for Fridge, 36 Grids Stackable Egg Holder Box (Blue)",
     "slug": "aavre-3-layer-egg-storage-container-36-grids-blue",
     "brand": "AAVRE",
@@ -1228,7 +1036,7 @@
     "isNew": true
   },
   {
-    "id": 32,
+    "id": 27,
     "name": "2-Layer Egg Storage Container for Fridge, 24 Grids Stackable Tray with Handle (Blue)",
     "slug": "aavre-2-layer-egg-storage-container-24-eggs-blue",
     "brand": "AAVRE",
@@ -1265,7 +1073,7 @@
     "isNew": true
   },
   {
-    "id": 33,
+    "id": 28,
     "name": "Cellulose Sponge Wipes for Kitchen Cleaning, Reusable Lint-Free Dishcloths (Pack of 10)",
     "slug": "aavre-cellulose-sponge-wipes-kitchen-cleaning-pack-of-10",
     "brand": "AAVRE",
@@ -1303,7 +1111,7 @@
     "isNew": true
   },
   {
-    "id": 34,
+    "id": 29,
     "name": "12 Inch Foldable Plastic Step Stool with Carry Handle (Brown & Beige)",
     "slug": "aavre-12-inch-foldable-step-stool-brown-beige",
     "brand": "AAVRE",
@@ -1342,7 +1150,7 @@
     "isNew": true
   },
   {
-    "id": 35,
+    "id": 30,
     "name": "Foldable Plastic Step Stool with Carry Handle – Heavy-Duty Non-Slip (Brown)",
     "slug": "aavre-foldable-plastic-step-stool-heavy-duty-brown",
     "brand": "AAVRE",
@@ -1379,7 +1187,7 @@
     "isNew": true
   },
   {
-    "id": 36,
+    "id": 31,
     "name": "12 Inch Foldable Plastic Step Stool with Carry Handle, Heavy Duty (Brown)",
     "slug": "aavre-12-inch-foldable-step-stool-heavy-duty-brown",
     "brand": "AAVRE",
@@ -1416,7 +1224,7 @@
     "isNew": true
   },
   {
-    "id": 37,
+    "id": 32,
     "name": "12 Inch Foldable Plastic Step Stool for Kids & Adults (Brown & Beige, Pack of 1)",
     "slug": "aavre-12-inch-foldable-step-stool-kids-adults-brown-beige",
     "brand": "AAVRE",
@@ -1453,7 +1261,7 @@
     "isNew": true
   },
   {
-    "id": 38,
+    "id": 33,
     "name": "12 Inch Foldable Plastic Step Stool – Heavy Duty Portable Stool (Brown & Beige)",
     "slug": "aavre-12-inch-heavy-duty-portable-step-stool-brown-beige",
     "brand": "AAVRE",
@@ -1489,7 +1297,7 @@
     "isNew": true
   },
   {
-    "id": 39,
+    "id": 34,
     "name": "Pet Waste Disposal Bags with Dispenser Holder & Carabiner Leash Clip (Green)",
     "slug": "aavre-pet-waste-disposal-bags-dispenser-carabiner-green",
     "brand": "AAVRE",
@@ -1526,7 +1334,7 @@
     "isNew": true
   },
   {
-    "id": 40,
+    "id": 35,
     "name": "Portable Diaper Disposal Bag Dispenser Refill Rolls – Leak Proof & Odor Control (6 Rolls)",
     "slug": "aavre-portable-diaper-disposal-bag-refill-6-rolls",
     "brand": "AAVRE",
@@ -1563,7 +1371,7 @@
     "isNew": true
   },
   {
-    "id": 41,
+    "id": 36,
     "name": "Portable Diaper Disposal Bag Dispenser with Refill Roll (1 Dispenser + 1 Roll)",
     "slug": "aavre-portable-diaper-disposal-bag-1-dispenser-1-roll",
     "brand": "AAVRE",
@@ -1598,42 +1406,7 @@
     "isNew": true
   },
   {
-    "id": 42,
-    "name": "Portable Diaper Disposal Bag Dispenser with Refill Rolls (1 Dispenser + 2 Rolls)",
-    "slug": "aavre-portable-diaper-disposal-bag-1-dispenser-2-rolls",
-    "brand": "AAVRE",
-    "storeName": "THE MOUNTAIN",
-    "merchantId": "A3DOYE5OE2CDBT",
-    "category": "Pet & Baby Care",
-    "price": 249,
-    "originalPrice": 599,
-    "discount": 58,
-    "images": [
-      "https://m.media-amazon.com/images/I/51X0R8RrwjL._SL1000_.jpg"
-    ],
-    "shortDescription": "Travel-friendly clip-on waste bag dispenser with 2 odor-control refill rolls for baby & pet care.",
-    "description": "Starter combo featuring a sturdy clip-on capsule dispenser plus two extra refill rolls of leak-proof disposal bags. An indispensable companion for parents on outings and daily pet walks.",
-    "features": [
-      "Combo includes 1 Clip-On Dispenser + 2 Refill Rolls",
-      "Locks away odor and moisture hygienically",
-      "Lightweight, washable dispenser shell"
-    ],
-    "specifications": {
-      "Type": "Disposal Bag Dispenser Combo",
-      "Quantity": "1 Dispenser + 2 Rolls",
-      "Country of Origin": "India"
-    },
-    "amazonUrl": "https://www.amazon.in/dp/B0HTPZXR3V",
-    "flipkartUrl": "",
-    "featured": false,
-    "inStock": true,
-    "rating": null,
-    "reviewsCount": 0,
-    "isBestSeller": false,
-    "isNew": true
-  },
-  {
-    "id": 43,
+    "id": 37,
     "name": "Dog Poop Bags Refill Rolls with Cute Paw Print Design (8 Rolls, Multicolor)",
     "slug": "aavre-dog-poop-bags-paw-print-8-rolls-multicolor",
     "brand": "AAVRE",
@@ -1670,7 +1443,7 @@
     "isNew": true
   },
   {
-    "id": 44,
+    "id": 38,
     "name": "Pet Waste Bags with Portable Dispenser, Multicolor Dog Poop Bag Holder",
     "slug": "aavre-pet-waste-bags-portable-dispenser-multicolor",
     "brand": "AAVRE",
@@ -1705,7 +1478,7 @@
     "isNew": true
   },
   {
-    "id": 45,
+    "id": 39,
     "name": "Multicolor Paw-Print Dog Poop Bag Refill Rolls (Pack of 10)",
     "slug": "aavre-multicolor-paw-print-dog-poop-bag-refill-pack-of-10",
     "brand": "AAVRE",
@@ -1740,7 +1513,7 @@
     "isNew": true
   },
   {
-    "id": 46,
+    "id": 40,
     "name": "Natural Peppermint Rodent Repellent Tablets (20 Pack) with Mesh Pouch",
     "slug": "aavre-natural-peppermint-rodent-repellent-20-pack",
     "brand": "AAVRE",
@@ -1779,7 +1552,7 @@
     "isNew": true
   },
   {
-    "id": 47,
+    "id": 41,
     "name": "Rat Repellent for Car & Home (10 Tablets) Peppermint Oil Deterrent",
     "slug": "aavre-rat-repellent-car-home-10-tablets-peppermint",
     "brand": "AAVRE",
@@ -1815,7 +1588,7 @@
     "isNew": true
   },
   {
-    "id": 48,
+    "id": 42,
     "name": "Leaf-Shaped Mini Stainless Steel Pocket Knife with Wooden Handle & Sheath (Brown)",
     "slug": "aavre-leaf-shaped-mini-pocket-knife-wooden-handle-brown",
     "brand": "AAVRE",
@@ -1852,51 +1625,16 @@
     "isNew": true
   },
   {
-    "id": 49,
-    "name": "Leaf-Shaped Mini Stainless Steel Pocket Utility Knife Keychain Cutter",
-    "slug": "aavre-leaf-shaped-mini-pocket-utility-knife-keychain",
-    "brand": "AAVRE",
-    "storeName": "THE MOUNTAIN",
-    "merchantId": "A3DOYE5OE2CDBT",
-    "category": "Tools, Pest Control & Toys",
-    "price": 199,
-    "originalPrice": 399,
-    "discount": 50,
-    "images": [
-      "https://m.media-amazon.com/images/I/61Mla2ylybL._SL1000_.jpg"
-    ],
-    "shortDescription": "Compact wood-handled miniature pocket utility knife with protective sheath for fruits, parcels & travel.",
-    "description": "A stylish, functional miniature utility knife built for effortless everyday tasks. Slip it into your pocket or attach to your keychain for quick parcel unboxing, outdoor fruit prep, or hobby cutting.",
-    "features": [
-      "Compact pocket-friendly leaf silhouette",
-      "Protective wooden sheath covers blade securely when stored",
-      "Rust-resistant stainless steel cutting edge"
-    ],
-    "specifications": {
-      "Type": "Keychain Pocket Knife",
-      "Material": "Stainless Steel + Wood Handle",
-      "Country of Origin": "India"
-    },
-    "amazonUrl": "https://www.amazon.in/dp/B0HTQ2X4NV",
-    "flipkartUrl": "",
-    "featured": false,
-    "inStock": true,
-    "rating": null,
-    "reviewsCount": 0,
-    "isBestSeller": false,
-    "isNew": true
-  },
-  {
-    "id": 50,
+    "id": 43,
     "name": "Inline Lever Wire Connectors, Dual-Circuit Terminal Block Jointer (50 Pcs | 2 In 2 Out)",
     "slug": "aavre-inline-lever-wire-connectors-50-pcs-2-in-2-out",
     "brand": "AAVRE",
     "storeName": "THE MOUNTAIN",
     "merchantId": "A3DOYE5OE2CDBT",
     "category": "Tools, Pest Control & Toys",
-    "price": 299,
+    "price": 269,
     "originalPrice": 499,
-    "discount": 40,
+    "discount": 46,
     "images": [
       "https://m.media-amazon.com/images/I/41lW41Lme0L._SL1000_.jpg"
     ],
@@ -1926,7 +1664,7 @@
     "isNew": true
   },
   {
-    "id": 51,
+    "id": 44,
     "name": "48-Piece Die-Cast Alloy Pull-Back Toy Car Set with Container Storage Box & Play Mat",
     "slug": "aavre-48-piece-die-cast-alloy-pull-back-toy-car-set",
     "brand": "AAVRE",
@@ -1963,5 +1701,977 @@
     "reviewsCount": 0,
     "isBestSeller": false,
     "isNew": true
+  },
+  {
+    "name": "Color Changing Foundation Stick with Built-in Brush | Korean Skin Care (13g, Ivory White)",
+    "slug": "lucas-color-changing-foundation-stick-with-brush-13g",
+    "brand": "Lucas SKIN CARE",
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50",
+    "category": "Makeup",
+    "price": 399,
+    "originalPrice": 1199,
+    "discount": 67,
+    "images": [
+      "https://m.media-amazon.com/images/I/51A04e4ub0L._SL1000_.jpg"
+    ],
+    "shortDescription": "Twist-up color changing Korean foundation stick with detachable blending brush for even, hydrating coverage.",
+    "description": "Achieve effortless colour-matched radiance on the go. This twist-up Korean foundation stick adapts seamlessly across facial skin tones while its oil-free, hydrating concealer formula delivers smooth satin coverage. Includes a built-in detachable blending brush inside a sleek metallic cap-on body.",
+    "features": [
+      "Twist-up solid color changing foundation stick adapts to skin tone",
+      "Built-in detachable blending brush for streak-free application",
+      "Oil-free hydrating lightweight concealer texture for all skin types",
+      "Compact cylindrical metallic casing ideal for purse & travel",
+      "Includes 1 foundation stick (13g) with outer protective box"
+    ],
+    "specifications": {
+      "Type": "Color Changing Foundation Stick",
+      "Net Weight": "13g",
+      "Variant": "Ivory White / Color Changing",
+      "Material Free": "Oil Free",
+      "Skin Type": "All Skin Types",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HVPNQFRK",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 45
+  },
+  {
+    "name": "Korean Cleansing Soap with Vitamin C, Kojic Acid & Niacinamide (Pack of 2)",
+    "slug": "lucas-kilamilo-korean-cleansing-soap-pack-of-2",
+    "brand": "Lucas SKIN CARE",
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50",
+    "category": "Skincare",
+    "price": 199,
+    "originalPrice": 399,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/51HFKyXQI2L._SL1000_.jpg"
+    ],
+    "shortDescription": "KILAMILO Korean brightening face & body soap bar infused with Vitamin C, Kojic Acid & Niacinamide.",
+    "description": "Gently wash away stubborn sun tan and dullness every day. This paraben-free and SLS-free Korean cleansing bar combines the brightening trio of Kojic Acid, Vitamin C, and Niacinamide to visibly fade dark spots and leave skin soft, fresh, and glowing.",
+    "features": [
+      "Brightening trio: Kojic Acid, Vitamin C & Niacinamide",
+      "Helps fade dark spots and remove sun tan on face & body",
+      "Paraben-free & SLS-free formula safe for all skin types",
+      "Refreshing citrus orange fragrance with gentle daily lather",
+      "Value Pack of 2 compact solid soap bars"
+    ],
+    "specifications": {
+      "Type": "Brightening Face & Body Soap",
+      "Quantity": "Pack of 2",
+      "Scent": "Orange",
+      "Skin Type": "All Skin Types",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0GS9R9V2W",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 46
+  },
+  {
+    "name": "Portable 2-in-1 Eyebrow Trimmer & Facial Hair Remover Razor (Multicolor)",
+    "slug": "lucas-portable-eyebrow-trimmer-facial-hair-remover-multicolor",
+    "brand": "Lucas SKIN CARE",
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50",
+    "category": "Nail Care & Beauty Tools",
+    "price": 299,
+    "originalPrice": 799,
+    "discount": 63,
+    "images": [
+      "https://m.media-amazon.com/images/I/61EtZwmhA1L._SL1000_.jpg"
+    ],
+    "shortDescription": "Travel-friendly lipstick-sized 2-in-1 eyebrow & facial epilator trimmer with built-in smartlight.",
+    "description": "Shape eyebrows and smoothly remove upper lip, chin, and cheek peach fuzz anytime without salon appointments. This stylish lipstick-sized trimmer features a built-in smartlight and compact storage case for quick, painless grooming anywhere.",
+    "features": [
+      "Versatile 2-in-1 trimmer for eyebrows, upper lip, cheeks & chin",
+      "Portable lipstick-sized body fits effortlessly in any handbag",
+      "Built-in smartlight highlights fine facial hairs clearly",
+      "Includes matching storage case for hygienic travel"
+    ],
+    "specifications": {
+      "Type": "Portable Facial & Eyebrow Epilator",
+      "Weight": "100g",
+      "Variant": "Multicolor",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0H8YT3Q2P",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 47
+  },
+  {
+    "name": "Nail & Cuticle Care Oil | Nourishing Fingernail & Toenail Treatment (30ml)",
+    "slug": "lucas-nail-cuticle-care-oil-easy-apply-30ml",
+    "brand": "Lucas SKIN CARE",
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50",
+    "category": "Nail Care & Beauty Tools",
+    "price": 228,
+    "originalPrice": 999,
+    "discount": 77,
+    "images": [
+      "https://m.media-amazon.com/images/I/61OHEqGFLdL._SL1000_.jpg"
+    ],
+    "shortDescription": "Easy-apply nourishing cuticle and nail treatment oil (30ml) for healthy fingernails and toenails.",
+    "description": "Maintain smooth cuticles and naturally glossy, well-nourished fingernails and toenails at home. This easy-apply 30ml treatment oil absorbs neatly during manicure and pedicure routines.",
+    "features": [
+      "Nourishing daily oil care for fingernails & toenails",
+      "Easy-apply formula ideal for home manicure & pedicure care",
+      "Generous 30ml bottle for long-lasting nail conditioning"
+    ],
+    "specifications": {
+      "Type": "Nail & Cuticle Care Oil",
+      "Liquid Volume": "30ml",
+      "Manufacturer": "Lucas SKIN CARE",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HPG4CH7T",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 48
+  },
+  {
+    "name": "Rat Repellent for Car & Home (10 Tablets) Peppermint Oil Rodent Deterrent",
+    "slug": "lucas-rat-repellent-car-home-10-tablets-peppermint",
+    "brand": "Lucas SKIN CARE",
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50",
+    "category": "Tools, Pest Control & Toys",
+    "price": 199,
+    "originalPrice": 499,
+    "discount": 60,
+    "images": [
+      "https://m.media-amazon.com/images/I/71OWvfPyrVL._SL1000_.jpg"
+    ],
+    "shortDescription": "No-kill natural peppermint, camphor & neem oil rat repellent tablets protecting car & bike wiring.",
+    "description": "Protect car engines, bike wiring, kitchens, and garages without traps or poisons. Formulated with peppermint oil, camphor, and neem extracts, these repellent pills offer up to 30 days of fresh botanical coverage across 120 sq ft.",
+    "features": [
+      "Natural plant-based blend: peppermint oil, camphor & neem extracts",
+      "Up to 30 days protection covering up to 120 sq ft",
+      "No-kill humane deterrent safe for homes, families & pets",
+      "Includes mesh pouch for easy placement in car engines & closets"
+    ],
+    "specifications": {
+      "Type": "Natural Rodent Repellent Tablets",
+      "Quantity": "10 Tablets",
+      "Weight": "210g",
+      "Ingredients": "Camphor, Neem, Peppermint Oil, Herbal Extracts",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTK5G6T2",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 49
+  },
+  {
+    "name": "Rat Repellent for Car & Home Pack of 1 (10 Tablets, Green) Peppermint Oil",
+    "slug": "lucas-rat-repellent-car-home-10-tablets-green",
+    "brand": "Lucas SKIN CARE",
+    "storeName": "LUCAS SKIN CARE",
+    "merchantId": "A3KB9SSR8RLK50",
+    "category": "Tools, Pest Control & Toys",
+    "price": 239,
+    "originalPrice": 699,
+    "discount": 66,
+    "images": [
+      "https://m.media-amazon.com/images/I/717By-lavOL._SL1000_.jpg"
+    ],
+    "shortDescription": "Peppermint oil rat & mouse controller pills (10 tablets) with mesh bag for vehicles & indoor storage.",
+    "description": "Keep rodents out of car engine bays, bike panels, garages, and storage areas safely and cleanly. Simply tear the sealed pouch, pop into the included mesh bag, and place wherever protection is needed.",
+    "features": [
+      "Concentrated peppermint oil repellent formula (10 tablets)",
+      "Covers up to 120 sq ft with up to 30 days of continuous freshness",
+      "No-trap, no-kill, non-toxic protection for indoor & outdoor use"
+    ],
+    "specifications": {
+      "Type": "Rodent & Mouse Repellent Tablets",
+      "Quantity": "10 Tablets (Pack of 1)",
+      "Color": "Green",
+      "Weight": "200g",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTJJPPH4",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 50
+  },
+  {
+    "name": "3-Layer Egg Storage Container for Fridge, 36 Grids Stackable Box (Pink)",
+    "slug": "aavre-3-layer-egg-storage-container-36-grids-pink",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 349,
+    "originalPrice": 799,
+    "discount": 56,
+    "images": [
+      "https://m.media-amazon.com/images/I/619OjHiS8lL._SL1000_.jpg"
+    ],
+    "shortDescription": "36-egg 3-layer stackable BPA-free transparent fridge egg organizer box with lid & carry handle (Pink).",
+    "description": "Keep your refrigerator neat and clutter-free with this 3-layer, 36-grid pink egg organizer box. Crafted from durable BPA-free food-grade plastic, it cushions each egg individually while locking out fridge odors.",
+    "features": [
+      "Large 36-egg capacity across 3 space-saving stacked tiers",
+      "Individual groove protection prevents cracking and rolling",
+      "Snap-lock lid with foldable carry handle",
+      "BPA-free food-grade transparent plastic for easy stock checking"
+    ],
+    "specifications": {
+      "Type": "3-Layer Egg Organizer Box",
+      "Capacity": "36 Eggs",
+      "Color": "Pink",
+      "Material": "BPA-Free Food-Grade Plastic",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTKFQ2M9",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 51
+  },
+  {
+    "name": "Bathroom Shelf Organiser Without Drill, Matte Black Aluminium (Pack of 2)",
+    "slug": "aavre-bathroom-shelf-organiser-without-drill-black-pack-of-2",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 599,
+    "originalPrice": 689,
+    "discount": 13,
+    "images": [
+      "https://m.media-amazon.com/images/I/71xX6Fzyf+L._SL1000_.jpg"
+    ],
+    "shortDescription": "Rustproof matte black aluminium wall-mounted bathroom & kitchen caddy shelves with no-drill adhesive.",
+    "description": "Upgrade your bathroom or kitchen walls without drilling a single hole. These rustproof matte black aluminium shelves mount cleanly using heavy-duty self-adhesive strips—ideal for shampoos, shower gels, spice jars, and toiletries.",
+    "features": [
+      "Pack of 2 durable, rustproof premium aluminium wall shelves",
+      "No-drill strong self-adhesive wall mount installation",
+      "Sleek matte black modern finish resists water & stains",
+      "Ideal for bathrooms, kitchens, laundry rooms & vanity walls"
+    ],
+    "specifications": {
+      "Type": "No-Drill Wall Shelf Organiser",
+      "Quantity": "Pack of 2 Shelves",
+      "Material": "Aluminium",
+      "Finish": "Matte Black",
+      "Dimensions": "13D x 30W x 5H cm",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HVTWP9G6",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 52
+  },
+  {
+    "name": "3-Layer Egg Storage Container for Fridge, 36 Grids Stackable Tray (Blue)",
+    "slug": "aavre-3-layer-egg-storage-container-36-grids-blue-v2",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 399,
+    "originalPrice": 799,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/61I0n5EeBIL._SL1000_.jpg"
+    ],
+    "shortDescription": "3-tier BPA-free stackable plastic refrigerator egg holder box holding 36 eggs (Blue).",
+    "description": "Organize up to three dozen eggs cleanly in your refrigerator. Features individual cushioned grooves, transparent food-grade walls, and a snap-lock handle lid for easy carrying.",
+    "features": [
+      "Large 36-egg 3-layer stackable organizer design",
+      "Individual groove protection prevents eggs from colliding",
+      "Snap-lock protective lid with foldable handle",
+      "Food-grade BPA-free plastic, easy to wash"
+    ],
+    "specifications": {
+      "Type": "3-Layer Egg Storage Container",
+      "Capacity": "36 Eggs",
+      "Color": "Blue",
+      "Material": "BPA-Free Plastic",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTK3WT34",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 53
+  },
+  {
+    "name": "Self Adhesive Bathroom Organiser Without Drill Rack Set (Matte Black)",
+    "slug": "aavre-self-adhesive-bathroom-organiser-rack-set-black",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 599,
+    "originalPrice": 899,
+    "discount": 33,
+    "images": [
+      "https://m.media-amazon.com/images/I/71oUMfrou8L._SL1000_.jpg"
+    ],
+    "shortDescription": "Wall-mounted rustproof aluminium self-adhesive bathroom organizer rack set for tiles, marble & glass.",
+    "description": "Keep shampoos, soaps, and daily toiletries neatly organized in wet bathrooms. This rustproof matte black aluminium rack set adheres smoothly to tiles, marble, glass, metal, or wood walls without tools or drilling.",
+    "features": [
+      "Pack of 2 wall-mounted aluminium bathroom storage shelves",
+      "Strong adhesive installation — zero drilling or wall damage",
+      "Rust-resistant matte black finish built for humid showers",
+      "Works on tiles, marble, glass, metal & smooth wood walls"
+    ],
+    "specifications": {
+      "Type": "Self-Adhesive Bathroom Rack Set",
+      "Quantity": "2 Shelves",
+      "Material": "Aluminium",
+      "Dimensions": "13.5D x 30W x 5H cm",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HVTZZFX5",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 54
+  },
+  {
+    "name": "Magic Eraser Melamine Cleaning Sponge – No Scratch Multi Surface (Pack of 1)",
+    "slug": "aavre-magic-eraser-melamine-cleaning-sponge-pack-of-1",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 89,
+    "originalPrice": 399,
+    "discount": 78,
+    "images": [
+      "https://m.media-amazon.com/images/I/61hPyXH7COL._SL1000_.jpg"
+    ],
+    "shortDescription": "Premium melamine foam eraser sponge removing tough stains with just water on walls, shoes & switch boards.",
+    "description": "Erase scuff marks, kitchen grease, soap scum, and switchboard grime effortlessly using only water—no harsh chemicals required. Dense micro-scrubbing melamine foam cleans gently without scratching surfaces.",
+    "features": [
+      "Removes tough stains on walls, kitchen, bathroom, shoes & switch boards",
+      "Works effectively with just water — zero chemical cleaners needed",
+      "Dense non-scratch melamine micro-scrubber foam",
+      "Lightweight and easy to grip"
+    ],
+    "specifications": {
+      "Type": "Melamine Magic Eraser Sponge",
+      "Quantity": "Pack of 1",
+      "Material": "Melamine Foam",
+      "Color": "White",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HVJCDFDD",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 55
+  },
+  {
+    "name": "Portable Diaper Disposal Bag Dispenser with Refill Rolls (1 Dispenser + 4 Rolls)",
+    "slug": "aavre-portable-diaper-disposal-bag-1-dispenser-4-rolls",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 249,
+    "originalPrice": 599,
+    "discount": 58,
+    "images": [
+      "https://m.media-amazon.com/images/I/61YMjAQ54oL._SL1000_.jpg"
+    ],
+    "shortDescription": "Two-tone mint & green clip-on biodegradable disposal bag capsule with 4 leak-proof refill rolls.",
+    "description": "Stay hygienically prepared on baby outings and daily dog walks. This refillable twist-lock capsule dispenser clips hands-free onto strollers, diaper bags, or dog leashes and includes 4 leak-proof odor-control rolls.",
+    "features": [
+      "Includes 1 clip-on capsule dispenser + 4 leak-proof refill rolls",
+      "Hands-free clip for baby strollers, diaper bags & dog leashes",
+      "Smooth single-bag dispensing with tear-resistant seams",
+      "Biodegradable polyethylene material for everyday travel utility"
+    ],
+    "specifications": {
+      "Type": "Portable Disposal Bag Dispenser Combo",
+      "Quantity": "1 Dispenser + 4 Rolls",
+      "Material": "Biodegradable Polyethylene",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQ2JQG3",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 56
+  },
+  {
+    "name": "2-in-1 Dual-Sided Hair Oil Applicator Comb with 7 Roller Ball Tips & Detangling Bristles",
+    "slug": "aavre-2-in-1-dual-sided-hair-oil-applicator-comb",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Hair & Scalp Care",
+    "price": 299,
+    "originalPrice": 999,
+    "discount": 70,
+    "images": [
+      "https://m.media-amazon.com/images/I/61KpjZubqJL._SL1000_.jpg"
+    ],
+    "shortDescription": "Dual-sided crystal scalp serum dispenser with 7 metal roller balls, fine detangling bristles & dropper.",
+    "description": "Apply hair oil, rosemary water, or scalp growth serums straight to the roots without sticky hands. Features 7 precision metal roller balls on one side and fine detangling guide teeth on the other, plus a transparent refillable tank.",
+    "features": [
+      "Targeted root application with 7 metal roller-ball dispenser tips",
+      "Dual-sided design combines roller applicator + fine detangling bristles",
+      "Transparent refillable chamber with included pipette dropper & cap",
+      "Compatible with hair oils, tonics, essences & scalp serums"
+    ],
+    "specifications": {
+      "Type": "2-in-1 Hair Oil Applicator Comb",
+      "Material": "Acrylic + Metal Roller Balls",
+      "Included": "Comb, Pipette Dropper & Storage Cap",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTQHG7ZQ",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 57
+  },
+  {
+    "name": "3-Compartment Plastic Cutlery Holder Stand with Draining Tray Base (Ivory)",
+    "slug": "aavre-3-compartment-cutlery-holder-stand-ivory",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 799,
+    "discount": 63,
+    "images": [
+      "https://m.media-amazon.com/images/I/51q49yynPHL._SL1000_.jpg"
+    ],
+    "shortDescription": "Ivory 3-slot spoon, fork & knife labeled cutlery stand with pastel pink self-draining drip tray.",
+    "description": "Keep freshly washed spoons, forks, and knives neatly sorted inside three labeled cylindrical cups resting on a detachable pastel pink drip-catcher tray. Compact, sturdy, and easy to rinse clean.",
+    "features": [
+      "3 labeled compartments printed with knife, spoon & fork icons",
+      "Self-draining base keeps cutlery dry and hygienic",
+      "Detachable cups for quick, hassle-free washing",
+      "Compact countertop footprint (12.5 x 13 x 10.5 cm)"
+    ],
+    "specifications": {
+      "Type": "Labeled Cutlery Organizer Stand",
+      "Color": "Ivory with Pink Tray",
+      "Dimensions": "12.5L x 13W x 10.5H cm",
+      "Weight": "250g",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTPHY93B",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 58
+  },
+  {
+    "name": "Glass Overnight Oats Jar with Airtight Lid & Spoon – 350ml Mason Jar (Yellow)",
+    "slug": "aavre-glass-overnight-oats-jar-350ml-yellow",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 299,
+    "originalPrice": 599,
+    "discount": 50,
+    "images": [
+      "https://m.media-amazon.com/images/I/51MvVVWtp3L._SL1000_.jpg"
+    ],
+    "shortDescription": "350ml freezer-safe wide-mouth clear glass breakfast jar with airtight yellow lid & spoon.",
+    "description": "Prep overnight oats, yogurt parfaits, chia pudding, or fresh cereal effortlessly. Made from thick crystal-clear glass with a 100% leak-proof airtight screw lid and attached spoon holder.",
+    "features": [
+      "350ml crystal-clear food-grade glass mason jar",
+      "100% airtight & leakproof lid keeps food fresh overnight",
+      "Wide-mouth design for easy filling, eating & cleaning",
+      "Freezer-safe and reusable grab-and-go breakfast set"
+    ],
+    "specifications": {
+      "Type": "Glass Overnight Oats Jar",
+      "Capacity": "350ml",
+      "Color": "Yellow Lid",
+      "Material": "Glass",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HTJ37BKP",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 59
+  },
+  {
+    "name": "Magnetic Nose Strips for Breathing & Anti-Snoring Nasal Dilator Clip",
+    "slug": "aavre-magnetic-nose-strips-breathing-anti-snoring",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pain Relief & Wellness",
+    "price": 299,
+    "originalPrice": 899,
+    "discount": 67,
+    "images": [
+      "https://m.media-amazon.com/images/I/61qdncgjJ0L._SL1000_.jpg"
+    ],
+    "shortDescription": "Reusable medical-grade silicone magnetic nasal breathing strips helping open airways and reduce snoring.",
+    "description": "Breathe easier day and night with AAVRE magnetic nasal strips. Gently expands nasal passages using medical-grade BPA-free silicone and embedded magnets to promote smoother airflow and restful sleep.",
+    "features": [
+      "Gently opens nasal airways to improve airflow & reduce snoring",
+      "Made from soft medical-grade BPA-free silicone",
+      "Lightweight, clean, reusable & travel-friendly",
+      "Includes separate hygienic storage cases"
+    ],
+    "specifications": {
+      "Type": "Magnetic Nasal Breathing Strips",
+      "Material": "Medical-Grade BPA-Free Silicone",
+      "Ideal For": "Sleep, Snoring Relief & Sports Breathing",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HVPY1N8F",
+    "flipkartUrl": "",
+    "featured": true,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 60
+  },
+  {
+    "name": "Cute Rabbit Wall Mounted Toothbrush Holder – Self Adhesive (Set of 2)",
+    "slug": "aavre-cute-rabbit-wall-mounted-toothbrush-holder-set-of-2",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 229,
+    "originalPrice": 799,
+    "discount": 71,
+    "images": [
+      "https://m.media-amazon.com/images/I/617L09Ud-YL._SL1000_.jpg"
+    ],
+    "shortDescription": "Adorable bunny-shaped self-adhesive bathroom organizer for toothbrushes, toothpaste, combs & brushes (Pack of 2).",
+    "description": "Brighten up kids and family bathrooms with these charming wall-mounted rabbit toothbrush holders. Strong self-adhesive pads attach firmly without drilling to hold toothbrushes, toothpaste, combs, or makeup brushes neatly off wet counters.",
+    "features": [
+      "Adorable bunny-shaped design loved by kids & families",
+      "Pack of 2 multipurpose self-adhesive wall organizers",
+      "No drilling needed — water-resistant durable plastic",
+      "Ideal for toothbrushes, toothpaste, combs & makeup brushes"
+    ],
+    "specifications": {
+      "Type": "Wall-Mounted Toothbrush Holder",
+      "Quantity": "Set of 2",
+      "Dimensions": "23.5L x 8.5W x 12H cm",
+      "Mounting": "Self-Adhesive Wall Mount",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXFQTQGN",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 61
+  },
+  {
+    "name": "Silicone Baby Flower Teether Toy (Yellow Daffodil)",
+    "slug": "aavre-silicone-baby-teether-toy-yellow-daffodil",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 249,
+    "originalPrice": 799,
+    "discount": 69,
+    "images": [
+      "https://m.media-amazon.com/images/I/51eKyuAaUCL._SL1000_.jpg"
+    ],
+    "shortDescription": "BIS Certified BPA-free food-grade silicone flower teething toy soothing sore gums for 0–24 months.",
+    "description": "Gentle, safe gum relief designed for tiny hands. Crafted from 100% food-grade, BPA-free, PVC-free, BIS-certified silicone in a cheerful Yellow Daffodil flower shape that babies love to grip and chew.",
+    "features": [
+      "BIS Certified, BPA-free, PVC-free & non-toxic food-grade silicone",
+      "Soft textured petals soothe sore teething gums (0–24 months)",
+      "Lightweight (51g) easy-grip ring handle for little hands",
+      "Easy to sanitize and travel-friendly"
+    ],
+    "specifications": {
+      "Type": "Silicone Baby Teether",
+      "Color": "Yellow Daffodil",
+      "Dimensions": "8 x 8 x 5 cm",
+      "Certification": "BIS Certified, BPA-Free",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXLMBLXS",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 62
+  },
+  {
+    "name": "Silicone & Wooden Baby Teether Ring – Soft Safe Gum Relief (0–12 Months)",
+    "slug": "aavre-silicone-wooden-baby-teether-ring",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 249,
+    "originalPrice": 899,
+    "discount": 72,
+    "images": [
+      "https://m.media-amazon.com/images/I/61CHflA7vaL._SL1000_.jpg"
+    ],
+    "shortDescription": "BPA-free soft silicone and smooth natural wooden chew ring supporting sensory development for infants.",
+    "description": "A thoughtful newborn essential blending soft food-grade silicone beads with a smooth natural wooden grasping ring. Encourages fine motor skills while gently easing infant teething discomfort.",
+    "features": [
+      "Safe, non-toxic BPA-free silicone & smooth natural wood ring",
+      "Lightweight, comfortable grip supports early sensory development",
+      "Easy to clean (detach wooden ring before boiling silicone)",
+      "Ideal baby shower & newborn gift"
+    ],
+    "specifications": {
+      "Type": "Silicone & Wooden Baby Teether",
+      "Material": "Food-Grade Silicone + Wood",
+      "Age Group": "0–12 Months",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXKZ8KSC",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 63
+  },
+  {
+    "name": "Silicone Baby Flower Teether Set (Pack of 2 – Yellow Daffodil & Pink Orchid)",
+    "slug": "aavre-silicone-baby-flower-teether-pack-of-2",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Pet & Baby Care",
+    "price": 399,
+    "originalPrice": 999,
+    "discount": 60,
+    "images": [
+      "https://m.media-amazon.com/images/I/513xnX9pGTL._SL1000_.jpg"
+    ],
+    "shortDescription": "2-piece adorable paraben-free flower silicone teether combo in Yellow Daffodil & Pink Orchid.",
+    "description": "Double the comfort for teething babies with this cute 2-piece flower teether combo—keep one at home and one inside your travel diaper bag. Crafted from lightweight, easy-grip paraben-free silicone.",
+    "features": [
+      "Value Pack of 2: Yellow Daffodil & Pink Orchid flower teethers",
+      "Soft baby-friendly paraben-free silicone soothes sore gums",
+      "Lightweight & effortless for infants to grasp"
+    ],
+    "specifications": {
+      "Type": "Baby Teether 2-Piece Set",
+      "Color": "Yellow & Pink",
+      "Quantity": "Pack of 2",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXLPXJ67",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 64
+  },
+  {
+    "name": "Silicone Cooking & Baking Spatula – Wide Non-Stick Turner (Heat Resistant)",
+    "slug": "aavre-silicone-cooking-baking-spatula-wide-turner",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 269,
+    "originalPrice": 699,
+    "discount": 62,
+    "images": [
+      "https://m.media-amazon.com/images/I/51yPy9XUfnL._SL1000_.jpg"
+    ],
+    "shortDescription": "Wide food-grade silicone shovel spatula heat resistant up to 230°C for pancakes, pizza, eggs & cakes.",
+    "description": "Flip omelettes, pancakes, fish fillets, and pizza slices effortlessly without scratching non-stick pans. Built from 100% food-grade silicone heat resistant up to 230°C with an ergonomic hanging handle.",
+    "features": [
+      "100% food-grade silicone safe for non-stick cookware",
+      "Heat resistant up to 230°C and dishwasher safe",
+      "Wide 26 x 12 cm shovel head lifts delicate foods cleanly",
+      "Ergonomic handle with hanging hole for neat storage"
+    ],
+    "specifications": {
+      "Type": "Wide Silicone Spatula Turner",
+      "Material": "Food-Grade Silicone",
+      "Dimensions": "26L x 12W cm",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXFJVLHJ",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 65
+  },
+  {
+    "name": "Silicone Pancake Spatula Turner – Wide Flexible Egg Flipper (Pack of 1)",
+    "slug": "aavre-silicone-pancake-spatula-turner-pack-of-1",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 279,
+    "originalPrice": 599,
+    "discount": 53,
+    "images": [
+      "https://m.media-amazon.com/images/I/51P-hpPVMCL._SL1000_.jpg"
+    ],
+    "shortDescription": "Thin wide flexible heat-resistant silicone flipper (27 x 12.5 cm) for pancakes, omelettes & pizza.",
+    "description": "Glides effortlessly beneath eggs, dosas, pancakes, and pastries thanks to its thin flexible beveled edge. Gentle on non-stick coatings and comfortable for everyday cooking.",
+    "features": [
+      "Thin wide flexible head for crisp, unbroken flipping",
+      "Heat resistant and safe on non-stick frying pans",
+      "Ergonomic non-slip grip for everyday cooking control"
+    ],
+    "specifications": {
+      "Type": "Silicone Pancake Turner",
+      "Size": "27 x 12.5 cm",
+      "Color": "Random",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXF9NRFP",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 66
+  },
+  {
+    "name": "Silicone Omelette Turner Spatula – Heat Resistant Non-Stick (Multicolor)",
+    "slug": "aavre-silicone-omelette-turner-spatula-multicolor",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 298,
+    "originalPrice": 499,
+    "discount": 40,
+    "images": [
+      "https://m.media-amazon.com/images/I/31a9MtBPJdL._SL1000_.jpg"
+    ],
+    "shortDescription": "Odorless wide curved silicone spatula withstanding -40°C to +240°C for frying, flipping & stirring.",
+    "description": "Designed with a curved scoop profile for flipping omelettes, parathas, and pancakes seamlessly. Made from durable food-grade silicone rated from -40°C to +240°C.",
+    "features": [
+      "Food-grade odorless silicone rated -40°C to +240°C",
+      "Curved wide blade handles omelettes, pancakes & stirring",
+      "Non-slip handle with convenient hanging loop"
+    ],
+    "specifications": {
+      "Type": "Silicone Omelette Turner",
+      "Size": "26 x 12 cm",
+      "Material": "Food-Grade Silicone",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXFK49L9",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 67
+  },
+  {
+    "name": "Silicone Pancake Shovel Wide Spatula Turner – Nonstick Fish & Egg Spatula",
+    "slug": "aavre-silicone-pancake-shovel-wide-fish-egg-spatula",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 294,
+    "originalPrice": 499,
+    "discount": 41,
+    "images": [
+      "https://m.media-amazon.com/images/I/41nE0vF1QrL._SL1000_.jpg"
+    ],
+    "shortDescription": "BPA-free nylon-core silicone wide turner (26 x 12 x 1.5 cm) ideal for fish, eggs, cookies & veggies.",
+    "description": "Sturdy inner nylon reinforcement meets flexible BPA-free silicone on the outside—giving you reliable leverage for delicate fish fillets, cookies, eggs, and sautéed vegetables.",
+    "features": [
+      "BPA-free food-grade silicone with supportive inner nylon core",
+      "Heat resistant up to 446°F (230°C)",
+      "Dishwasher safe and gentle on non-stick coatings"
+    ],
+    "specifications": {
+      "Type": "Wide Fish & Pancake Spatula",
+      "Size": "26 x 12 x 1.5 cm",
+      "Material": "Silicone & Nylon",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXFJDKF9",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 68
+  },
+  {
+    "name": "Non-Stick Wide Silicone Pizza Shovel & Egg Scraper Spatula",
+    "slug": "aavre-wide-silicone-pizza-shovel-egg-scraper-spatula",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 294,
+    "originalPrice": 599,
+    "discount": 51,
+    "images": [
+      "https://m.media-amazon.com/images/I/21X-dpAGvhL._SL1000_.jpg"
+    ],
+    "shortDescription": "Non-toxic wide silicone scraper spatula (-40°C to +240°C) for baking, cakes, eggs & pizza.",
+    "description": "Multi-purpose wide silicone shovel turner built for clean lifting and serving of cakes, pizzas, eggs, and skillet dishes without scratching non-stick surfaces.",
+    "features": [
+      "Non-toxic food-grade odorless silicone",
+      "Heat resistant -40°C to +240°C",
+      "Ergonomic handle with hanging hole"
+    ],
+    "specifications": {
+      "Type": "Silicone Pizza & Baking Spatula",
+      "Dimensions": "26L x 12W cm",
+      "Material": "Silicone",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXFFBMPX",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 69
+  },
+  {
+    "name": "Silicone Pancake Shovel & Omelette Spatula – Wide Nonstick Turner (Set of 2)",
+    "slug": "aavre-silicone-pancake-omelette-spatula-set-of-2",
+    "brand": "AAVRE",
+    "storeName": "THE MOUNTAIN",
+    "merchantId": "A3DOYE5OE2CDBT",
+    "category": "Home & Kitchen",
+    "price": 369,
+    "originalPrice": 899,
+    "discount": 59,
+    "images": [
+      "https://m.media-amazon.com/images/I/514sjwA31HL._SL1000_.jpg"
+    ],
+    "shortDescription": "Value 2-piece seamless silicone-over-nylon wide spatulas (-60°C to 250°C) for eggs, fish & pizza.",
+    "description": "Save with this 2-piece kitchen spatula combo crafted with a seamless, stain-resistant silicone exterior over a strong nylon core. Handles temperatures from -60°C to 250°C effortlessly.",
+    "features": [
+      "Value Set of 2 wide non-stick silicone spatulas",
+      "Seamless one-piece hygienic design with hanging hole",
+      "Heat resistant -60°C to 250°C and stain resistant"
+    ],
+    "specifications": {
+      "Type": "Silicone Spatula 2-Piece Set",
+      "Quantity": "Set of 2",
+      "Dimensions": "26L x 12W cm",
+      "Material": "Silicone & Inner Nylon",
+      "Country of Origin": "India"
+    },
+    "amazonUrl": "https://www.amazon.in/dp/B0HXFHBL6C",
+    "flipkartUrl": "",
+    "featured": false,
+    "inStock": true,
+    "rating": null,
+    "reviewsCount": 0,
+    "isBestSeller": false,
+    "isNew": true,
+    "id": 70
   }
 ]

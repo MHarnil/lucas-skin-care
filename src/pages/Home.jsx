@@ -130,6 +130,8 @@ export default function Home() {
     .filter((p) => p.featured && p.brand === 'Lucas SKIN CARE')
     .slice(0, 4);
 
+  const aavreTotal = productsData.filter((p) => p.brand === 'AAVRE').length;
+
   const aavreShowcase = productsData
     .filter((p) => p.brand === 'AAVRE' && p.featured)
     .slice(0, 8);
@@ -152,7 +154,7 @@ export default function Home() {
               <span className="text-[#8F8489]">•</span>
               <span className="text-amber-600 font-bold flex items-center gap-1">
                 <Star className="w-3 h-3 fill-amber-500 text-amber-500" />
-                51 Verified Products
+                {productsData.length} Verified Products
               </span>
             </div>
 
@@ -178,7 +180,7 @@ export default function Home() {
                 to="/shop"
                 className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-[#B76E79] hover:bg-[#9A535E] text-white text-sm font-semibold tracking-wide shadow-[0_6px_20px_rgba(183,110,121,0.25)] hover:shadow-[0_10px_24px_rgba(183,110,121,0.35)] transition-all cursor-pointer"
               >
-                <span>Browse All 51 Products</span>
+                <span>Browse All {productsData.length} Products</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
 
@@ -574,15 +576,15 @@ export default function Home() {
               Hair Care, Home & Everyday Essentials
             </h2>
             <p className="text-sm text-[#665E62] mt-1.5 max-w-xl">
-              Discover 33 practical essentials from our official AAVRE Amazon India storefront—crystal
-              hair oil applicator combs, fridge & kitchen organizers, pet disposal dispensers, tools & toys.
+              Discover {aavreTotal} practical essentials from our official AAVRE Amazon India storefront—crystal
+              hair oil applicator combs, bathroom shelves, silicone spatulas, egg trays, pet & baby care, tools & toys.
             </p>
           </div>
           <Link
             to="/shop?brand=AAVRE"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-[#E8A5B5] hover:bg-[#B76E79] hover:text-white hover:border-[#B76E79] text-sm font-semibold text-[#292526] transition-all self-start sm:self-auto"
           >
-            <span>Explore All 33 AAVRE Items</span>
+            <span>Explore All {aavreTotal} AAVRE Items</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

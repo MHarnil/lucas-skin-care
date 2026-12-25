@@ -5,7 +5,7 @@
     "slug": "skincare",
     "description": "Korean D-Tan face creams, sun damage repair, and Kojic Acid & Niacinamide brightening soaps.",
     "image": "https://m.media-amazon.com/images/I/713S7fhXtDL._SL1000_.jpg",
-    "itemCount": 3,
+    "itemCount": 5,
     "accent": "#E8A5B5"
   },
   {
@@ -14,7 +14,7 @@
     "slug": "fragrance-attar",
     "description": "Traditional alcohol-free herbal Kasturi paste attars, Kasturi Gold, and long-lasting musk perfumes.",
     "image": "https://m.media-amazon.com/images/I/717dv0z51JL._SL1000_.jpg",
-    "itemCount": 3,
+    "itemCount": 4,
     "accent": "#B76E79"
   },
   {
@@ -23,7 +23,7 @@
     "slug": "pain-relief-wellness",
     "description": "Japanese formula soothing massage gels with Arnica, Mugwort, and Camphor for joint & muscle relief.",
     "image": "https://m.media-amazon.com/images/I/71hwj01UiPL._SL1000_.jpg",
-    "itemCount": 2,
+    "itemCount": 3,
     "accent": "#4A7C59"
   },
   {
@@ -41,7 +41,7 @@
     "slug": "makeup",
     "description": "2-in-1 Korean anti-wrinkle foundation sticks with built-in blending contour brushes.",
     "image": "https://m.media-amazon.com/images/I/61eHJ+EJKRL._SL1000_.jpg",
-    "itemCount": 2,
+    "itemCount": 3,
     "accent": "#D4889B"
   },
   {
@@ -50,7 +50,7 @@
     "slug": "nail-care-beauty-tools",
     "description": "Anti-Paronychia nail relief oils, cuticle treatments, and rechargeable 2-in-1 facial & eyebrow trimmers.",
     "image": "https://m.media-amazon.com/images/I/610c+Bq6rUL._SL1000_.jpg",
-    "itemCount": 3,
+    "itemCount": 4,
     "accent": "#C59B27"
   },
   {
@@ -68,7 +68,7 @@
     "slug": "home-kitchen",
     "description": "Fridge door organizers, ribbed cutlery stands, glass overnight oats jars, egg trays, sponge wipes & foldable step stools.",
     "image": "https://m.media-amazon.com/images/I/710N6aZ8BlL._SL1000_.jpg",
-    "itemCount": 17,
+    "itemCount": 28,
     "accent": "#8D6E63"
   },
   {
@@ -77,7 +77,7 @@
     "slug": "pet-baby-care",
     "description": "Leak-proof dog poop bags, portable paw-print waste dispensers, and odor-control baby diaper disposal bags.",
     "image": "https://m.media-amazon.com/images/I/61Tb3uObEKL._SL1000_.jpg",
-    "itemCount": 7,
+    "itemCount": 10,
     "accent": "#4A7C59"
   },
   {
@@ -86,7 +86,7 @@
     "slug": "tools-pest-toys",
     "description": "Natural peppermint rodent repellents, leaf pocket utility knives, lever wire connectors & 48-piece toy car sets.",
     "image": "https://m.media-amazon.com/images/I/81+YvzX-9oL._SL1000_.jpg",
-    "itemCount": 6,
+    "itemCount": 7,
     "accent": "#D97706"
   }
 ]
